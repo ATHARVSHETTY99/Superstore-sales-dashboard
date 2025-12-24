@@ -1,0 +1,1001 @@
+row_id,order_id,order_date,ship_date,ship_mode,customer_name,segment,state,country,category,sub_category,product_name,sales,quantity,profit
+1,CA-100000,2019-01-01,2019-01-04,First Class,Customer 331,Home Office,Georgia,United States,Technology,Phones,Smartphone X,1099.33,5,20.21
+2,CA-100001,2019-01-01,2019-01-07,Standard Class,Customer 192,Consumer,California,United States,Furniture,Bookcases,Wooden Shelf,89.34,8,324.6
+3,CA-100002,2019-01-02,2019-01-04,Same Day,Customer 476,Home Office,Illinois,United States,Office Supplies,Binders,3-Ring Binder,650.76,1,186.15
+4,CA-100003,2019-01-03,2019-01-04,First Class,Customer 485,Home Office,Ohio,United States,Office Supplies,Storage,Filing Box,303.51,7,392.45
+5,CA-100004,2019-01-03,2019-01-05,Standard Class,Customer 265,Corporate,Washington,United States,Furniture,Chairs,Recliner,24.83,9,384.53
+6,CA-100005,2019-01-04,2019-01-07,Standard Class,Customer 81,Corporate,Georgia,United States,Office Supplies,Art,Sketch Pad,663.03,7,224.5
+7,CA-100006,2019-01-05,2019-01-07,Standard Class,Customer 44,Corporate,Texas,United States,Office Supplies,Binders,Heavy Duty Binder,315.87,4,33.18
+8,CA-100007,2019-01-06,2019-01-10,Second Class,Customer 190,Consumer,Georgia,United States,Office Supplies,Art,Sketch Pad,1092.27,8,206.7
+9,CA-100008,2019-01-06,2019-01-10,Second Class,Customer 41,Consumer,Ohio,United States,Furniture,Tables,Wood Table,1243.96,9,76.42
+10,CA-100009,2019-01-07,2019-01-10,First Class,Customer 81,Home Office,New York,United States,Furniture,Chairs,Ergonomic Chair,1480.4,8,127.7
+11,CA-100010,2019-01-08,2019-01-09,Same Day,Customer 268,Corporate,California,United States,Furniture,Bookcases,Steel Bookcase,1389.82,9,361.73
+12,CA-100011,2019-01-09,2019-01-15,First Class,Customer 35,Consumer,New York,United States,Technology,Machines,Fax Machine,491.15,3,216.08
+13,CA-100012,2019-01-09,2019-01-15,First Class,Customer 283,Consumer,Ohio,United States,Furniture,Bookcases,Wooden Shelf,1274.13,5,202.57
+14,CA-100013,2019-01-10,2019-01-11,Same Day,Customer 96,Corporate,Washington,United States,Technology,Accessories,USB Cable,661.81,3,-35.86
+15,CA-100014,2019-01-11,2019-01-14,First Class,Customer 86,Corporate,Texas,United States,Technology,Machines,Printer A4,812.06,4,374.28
+16,CA-100015,2019-01-11,2019-01-14,Same Day,Customer 348,Consumer,Ohio,United States,Furniture,Tables,Wood Table,162.71,4,351.65
+17,CA-100016,2019-01-12,2019-01-13,First Class,Customer 359,Corporate,Georgia,United States,Office Supplies,Paper,Copy Paper 500pk,345.76,9,318.11
+18,CA-100017,2019-01-13,2019-01-16,Standard Class,Customer 160,Consumer,Florida,United States,Technology,Phones,Basic Phone,337.05,3,71.24
+19,CA-100018,2019-01-14,2019-01-15,Second Class,Customer 113,Consumer,New York,United States,Furniture,Tables,Wood Table,384.6,7,173.76
+20,CA-100019,2019-01-14,2019-01-15,Second Class,Customer 403,Corporate,Texas,United States,Furniture,Tables,Meeting Table,619.5,7,75.39
+21,CA-100020,2019-01-15,2019-01-18,Same Day,Customer 123,Consumer,Ohio,United States,Furniture,Tables,Meeting Table,831.58,7,252.46
+22,CA-100021,2019-01-16,2019-01-17,Second Class,Customer 124,Home Office,Illinois,United States,Office Supplies,Art,Marker Set,950.3,6,129.47
+23,CA-100022,2019-01-17,2019-01-20,First Class,Customer 147,Home Office,Florida,United States,Furniture,Bookcases,Wooden Shelf,492.31,4,-42.54
+24,CA-100023,2019-01-17,2019-01-18,Second Class,Customer 434,Home Office,Ohio,United States,Furniture,Chairs,Recliner,1405.41,1,254.06
+25,CA-100024,2019-01-18,2019-01-19,Standard Class,Customer 385,Corporate,Florida,United States,Office Supplies,Binders,3-Ring Binder,346.68,9,182.49
+26,CA-100025,2019-01-19,2019-01-22,Same Day,Customer 152,Corporate,Georgia,United States,Furniture,Chairs,Recliner,287.12,9,107.14
+27,CA-100026,2019-01-19,2019-01-25,First Class,Customer 112,Corporate,California,United States,Furniture,Bookcases,Steel Bookcase,246.63,6,251.04
+28,CA-100027,2019-01-20,2019-01-23,Same Day,Customer 445,Consumer,Florida,United States,Technology,Phones,Smartphone X,429.46,2,168.53
+29,CA-100028,2019-01-21,2019-01-24,Second Class,Customer 128,Consumer,Georgia,United States,Furniture,Chairs,Leather Chair,491.47,4,114.91
+30,CA-100029,2019-01-22,2019-01-25,Standard Class,Customer 264,Home Office,New York,United States,Technology,Machines,Fax Machine,401.48,6,390.5
+31,CA-100030,2019-01-22,2019-01-27,Same Day,Customer 147,Home Office,Georgia,United States,Office Supplies,Paper,Premium Paper,969.43,1,37.86
+32,CA-100031,2019-01-23,2019-01-27,Second Class,Customer 37,Consumer,California,United States,Furniture,Chairs,Leather Chair,1431.12,5,347.57
+33,CA-100032,2019-01-24,2019-01-29,Second Class,Customer 416,Home Office,California,United States,Office Supplies,Paper,Copy Paper 500pk,1445.61,1,-16.09
+34,CA-100033,2019-01-25,2019-01-31,Same Day,Customer 114,Home Office,Illinois,United States,Technology,Accessories,Bluetooth Headset,595.06,6,263.21
+35,CA-100034,2019-01-25,2019-01-26,Second Class,Customer 299,Corporate,Georgia,United States,Technology,Accessories,Bluetooth Headset,779.9,2,95.15
+36,CA-100035,2019-01-26,2019-01-31,Same Day,Customer 391,Consumer,Florida,United States,Technology,Phones,Basic Phone,1214.99,3,65.29
+37,CA-100036,2019-01-27,2019-01-31,Standard Class,Customer 322,Home Office,Ohio,United States,Furniture,Chairs,Leather Chair,1194.71,3,102.1
+38,CA-100037,2019-01-28,2019-02-03,Second Class,Customer 180,Corporate,Illinois,United States,Office Supplies,Storage,Plastic Crate,236.79,6,215.87
+39,CA-100038,2019-01-28,2019-02-01,Same Day,Customer 108,Consumer,Ohio,United States,Technology,Accessories,Bluetooth Headset,194.96,1,322.54
+40,CA-100039,2019-01-29,2019-02-02,Same Day,Customer 269,Corporate,Florida,United States,Office Supplies,Paper,Premium Paper,799.38,3,236.84
+41,CA-100040,2019-01-30,2019-02-01,Second Class,Customer 474,Consumer,Illinois,United States,Office Supplies,Binders,3-Ring Binder,1193.8,3,147.54
+42,CA-100041,2019-01-30,2019-01-31,First Class,Customer 290,Corporate,Illinois,United States,Technology,Machines,Printer A4,1034.31,1,27.98
+43,CA-100042,2019-01-31,2019-02-05,Standard Class,Customer 349,Home Office,New York,United States,Furniture,Chairs,Ergonomic Chair,959.21,7,245.7
+44,CA-100043,2019-02-01,2019-02-05,Second Class,Customer 47,Consumer,Illinois,United States,Office Supplies,Art,Marker Set,1137.98,9,103.85
+45,CA-100044,2019-02-02,2019-02-03,Standard Class,Customer 222,Consumer,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,267.12,5,163.06
+46,CA-100045,2019-02-02,2019-02-04,Standard Class,Customer 147,Corporate,Georgia,United States,Office Supplies,Binders,Heavy Duty Binder,954.47,2,67.4
+47,CA-100046,2019-02-03,2019-02-05,Second Class,Customer 476,Home Office,Florida,United States,Furniture,Chairs,Ergonomic Chair,248.59,8,374.75
+48,CA-100047,2019-02-04,2019-02-08,First Class,Customer 65,Consumer,Georgia,United States,Office Supplies,Storage,Filing Box,197.11,3,319.29
+49,CA-100048,2019-02-05,2019-02-07,First Class,Customer 215,Consumer,Texas,United States,Office Supplies,Storage,Filing Box,414.57,2,-32.47
+50,CA-100049,2019-02-05,2019-02-09,Standard Class,Customer 114,Consumer,New York,United States,Furniture,Tables,Meeting Table,39.79,2,67.31
+51,CA-100050,2019-02-06,2019-02-07,Same Day,Customer 192,Home Office,California,United States,Furniture,Chairs,Ergonomic Chair,1451.53,4,29.85
+52,CA-100051,2019-02-07,2019-02-12,Same Day,Customer 369,Home Office,Washington,United States,Technology,Accessories,Bluetooth Headset,1165.74,8,340.2
+53,CA-100052,2019-02-07,2019-02-11,Same Day,Customer 217,Corporate,Washington,United States,Technology,Phones,Smartphone X,159.17,1,190.45
+54,CA-100053,2019-02-08,2019-02-09,First Class,Customer 284,Corporate,Ohio,United States,Technology,Machines,Printer A4,84.96,9,331.21
+55,CA-100054,2019-02-09,2019-02-10,Same Day,Customer 379,Consumer,Florida,United States,Technology,Accessories,Bluetooth Headset,129.51,5,81.94
+56,CA-100055,2019-02-10,2019-02-16,First Class,Customer 122,Consumer,New York,United States,Furniture,Bookcases,Wooden Shelf,1185.48,5,172.49
+57,CA-100056,2019-02-10,2019-02-14,Second Class,Customer 253,Corporate,Ohio,United States,Technology,Phones,Smartphone X,1060.22,9,292.68
+58,CA-100057,2019-02-11,2019-02-13,Second Class,Customer 29,Consumer,Illinois,United States,Office Supplies,Paper,Premium Paper,113.78,2,351.35
+59,CA-100058,2019-02-12,2019-02-13,Second Class,Customer 132,Corporate,Florida,United States,Technology,Phones,Smartphone X,1321.14,1,376.26
+60,CA-100059,2019-02-13,2019-02-15,First Class,Customer 39,Corporate,New York,United States,Technology,Machines,Printer A4,570.09,7,140.9
+61,CA-100060,2019-02-13,2019-02-18,First Class,Customer 361,Home Office,California,United States,Furniture,Chairs,Leather Chair,705.65,4,3.47
+62,CA-100061,2019-02-14,2019-02-15,Standard Class,Customer 117,Corporate,Texas,United States,Technology,Phones,Basic Phone,1443.45,1,-12.7
+63,CA-100062,2019-02-15,2019-02-19,Second Class,Customer 164,Home Office,New York,United States,Furniture,Chairs,Ergonomic Chair,487.42,6,366.09
+64,CA-100063,2019-02-16,2019-02-22,First Class,Customer 144,Home Office,California,United States,Furniture,Tables,Wood Table,945.95,1,232.4
+65,CA-100064,2019-02-16,2019-02-20,Second Class,Customer 8,Corporate,Florida,United States,Technology,Accessories,USB Cable,91.51,6,155.05
+66,CA-100065,2019-02-17,2019-02-20,Standard Class,Customer 447,Consumer,California,United States,Office Supplies,Art,Sketch Pad,347.95,5,388.48
+67,CA-100066,2019-02-18,2019-02-20,First Class,Customer 256,Consumer,Ohio,United States,Furniture,Chairs,Ergonomic Chair,1028.67,3,320.14
+68,CA-100067,2019-02-18,2019-02-23,First Class,Customer 289,Corporate,California,United States,Furniture,Tables,Meeting Table,1399.43,2,198.21
+69,CA-100068,2019-02-19,2019-02-20,Standard Class,Customer 315,Home Office,California,United States,Office Supplies,Art,Marker Set,229.87,5,287.31
+70,CA-100069,2019-02-20,2019-02-26,Same Day,Customer 465,Consumer,Ohio,United States,Furniture,Chairs,Leather Chair,60.05,1,-43.85
+71,CA-100070,2019-02-21,2019-02-23,Standard Class,Customer 83,Consumer,Washington,United States,Furniture,Tables,Wood Table,835.37,5,276.75
+72,CA-100071,2019-02-21,2019-02-22,Same Day,Customer 288,Corporate,Florida,United States,Office Supplies,Paper,Premium Paper,380.91,4,52.89
+73,CA-100072,2019-02-22,2019-02-25,Standard Class,Customer 268,Consumer,Illinois,United States,Technology,Machines,Fax Machine,749.76,6,297.54
+74,CA-100073,2019-02-23,2019-02-28,Second Class,Customer 398,Corporate,New York,United States,Furniture,Tables,Meeting Table,1188.77,1,10.31
+75,CA-100074,2019-02-24,2019-02-26,Standard Class,Customer 286,Home Office,New York,United States,Technology,Machines,Fax Machine,927.81,2,107.76
+76,CA-100075,2019-02-24,2019-02-28,Standard Class,Customer 247,Corporate,New York,United States,Technology,Machines,Fax Machine,525.64,6,152.91
+77,CA-100076,2019-02-25,2019-02-26,Same Day,Customer 340,Consumer,Texas,United States,Furniture,Chairs,Ergonomic Chair,224.87,8,328.94
+78,CA-100077,2019-02-26,2019-03-01,Standard Class,Customer 400,Consumer,New York,United States,Office Supplies,Paper,Premium Paper,496.48,3,191.77
+79,CA-100078,2019-02-26,2019-03-03,Standard Class,Customer 92,Corporate,Washington,United States,Technology,Machines,Printer A4,1459.8,3,-31.61
+80,CA-100079,2019-02-27,2019-03-05,Standard Class,Customer 433,Corporate,Texas,United States,Office Supplies,Paper,Premium Paper,185.35,9,110.2
+81,CA-100080,2019-02-28,2019-03-06,First Class,Customer 319,Consumer,California,United States,Furniture,Bookcases,Steel Bookcase,142.97,9,259.5
+82,CA-100081,2019-03-01,2019-03-07,Standard Class,Customer 474,Home Office,Illinois,United States,Office Supplies,Art,Marker Set,131.35,3,33.03
+83,CA-100082,2019-03-01,2019-03-04,First Class,Customer 407,Corporate,New York,United States,Office Supplies,Paper,Premium Paper,59.84,8,9.9
+84,CA-100083,2019-03-02,2019-03-03,First Class,Customer 485,Corporate,Ohio,United States,Technology,Phones,Basic Phone,673.88,3,128.72
+85,CA-100084,2019-03-03,2019-03-07,Second Class,Customer 68,Corporate,New York,United States,Furniture,Chairs,Recliner,138.36,9,350.74
+86,CA-100085,2019-03-04,2019-03-05,Same Day,Customer 83,Corporate,California,United States,Furniture,Chairs,Leather Chair,134.95,6,214.08
+87,CA-100086,2019-03-04,2019-03-07,Second Class,Customer 454,Consumer,California,United States,Furniture,Tables,Meeting Table,970.65,2,59.96
+88,CA-100087,2019-03-05,2019-03-09,Standard Class,Customer 331,Corporate,Illinois,United States,Furniture,Chairs,Leather Chair,341.87,6,60.68
+89,CA-100088,2019-03-06,2019-03-11,Same Day,Customer 408,Home Office,Illinois,United States,Office Supplies,Storage,Filing Box,1345.66,7,-26.76
+90,CA-100089,2019-03-07,2019-03-13,Same Day,Customer 486,Home Office,Illinois,United States,Office Supplies,Art,Sketch Pad,1376.51,6,388.78
+91,CA-100090,2019-03-07,2019-03-12,Standard Class,Customer 410,Corporate,Florida,United States,Furniture,Tables,Wood Table,804.88,3,327.36
+92,CA-100091,2019-03-08,2019-03-14,Second Class,Customer 382,Home Office,Ohio,United States,Technology,Phones,Basic Phone,367.4,1,224.78
+93,CA-100092,2019-03-09,2019-03-14,First Class,Customer 138,Corporate,Washington,United States,Furniture,Bookcases,Steel Bookcase,82.48,2,154.42
+94,CA-100093,2019-03-09,2019-03-12,First Class,Customer 408,Corporate,Ohio,United States,Office Supplies,Art,Marker Set,212.54,9,292.1
+95,CA-100094,2019-03-10,2019-03-13,Second Class,Customer 418,Home Office,New York,United States,Technology,Accessories,Bluetooth Headset,1394.65,2,5.93
+96,CA-100095,2019-03-11,2019-03-16,Standard Class,Customer 316,Corporate,New York,United States,Furniture,Tables,Meeting Table,1263.53,8,322.57
+97,CA-100096,2019-03-12,2019-03-14,Second Class,Customer 402,Home Office,Georgia,United States,Furniture,Chairs,Ergonomic Chair,357.36,4,92.29
+98,CA-100097,2019-03-12,2019-03-13,Second Class,Customer 145,Consumer,Ohio,United States,Office Supplies,Art,Marker Set,938.03,1,286.42
+99,CA-100098,2019-03-13,2019-03-16,Standard Class,Customer 134,Home Office,Ohio,United States,Technology,Accessories,USB Cable,104.6,8,230.91
+100,CA-100099,2019-03-14,2019-03-17,Same Day,Customer 157,Corporate,California,United States,Technology,Accessories,USB Cable,254.26,1,190.06
+101,CA-100100,2019-03-15,2019-03-21,Standard Class,Customer 10,Consumer,New York,United States,Furniture,Chairs,Ergonomic Chair,1168.97,1,-34.91
+102,CA-100101,2019-03-15,2019-03-19,Same Day,Customer 15,Consumer,Georgia,United States,Office Supplies,Paper,Premium Paper,1232.78,4,155.65
+103,CA-100102,2019-03-16,2019-03-19,First Class,Customer 420,Corporate,New York,United States,Furniture,Chairs,Recliner,616.39,2,-44.51
+104,CA-100103,2019-03-17,2019-03-19,Standard Class,Customer 363,Corporate,Washington,United States,Technology,Phones,Basic Phone,276.49,8,212.53
+105,CA-100104,2019-03-17,2019-03-21,Same Day,Customer 356,Consumer,Georgia,United States,Office Supplies,Binders,3-Ring Binder,387.74,8,342.46
+106,CA-100105,2019-03-18,2019-03-23,Standard Class,Customer 296,Consumer,Illinois,United States,Furniture,Bookcases,Wooden Shelf,1158.01,9,140.86
+107,CA-100106,2019-03-19,2019-03-23,Standard Class,Customer 471,Consumer,California,United States,Technology,Machines,Printer A4,174.29,5,24.48
+108,CA-100107,2019-03-20,2019-03-25,Second Class,Customer 202,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,344.96,5,120.69
+109,CA-100108,2019-03-20,2019-03-26,Standard Class,Customer 391,Corporate,New York,United States,Office Supplies,Paper,Copy Paper 500pk,600.26,9,338.58
+110,CA-100109,2019-03-21,2019-03-22,First Class,Customer 180,Corporate,Washington,United States,Office Supplies,Storage,Plastic Crate,882.67,3,61.7
+111,CA-100110,2019-03-22,2019-03-24,Second Class,Customer 49,Home Office,California,United States,Furniture,Chairs,Ergonomic Chair,872.98,6,49.04
+112,CA-100111,2019-03-23,2019-03-24,Same Day,Customer 141,Corporate,Ohio,United States,Furniture,Chairs,Leather Chair,1291.64,8,175.99
+113,CA-100112,2019-03-23,2019-03-29,Same Day,Customer 424,Home Office,Texas,United States,Technology,Machines,Fax Machine,1347.59,1,-33.55
+114,CA-100113,2019-03-24,2019-03-25,Standard Class,Customer 222,Corporate,New York,United States,Furniture,Tables,Wood Table,682.67,2,190.51
+115,CA-100114,2019-03-25,2019-03-27,Standard Class,Customer 467,Corporate,Texas,United States,Technology,Phones,Basic Phone,1293.37,7,288.96
+116,CA-100115,2019-03-26,2019-03-27,Second Class,Customer 247,Home Office,Georgia,United States,Furniture,Bookcases,Steel Bookcase,238.45,2,340.15
+117,CA-100116,2019-03-26,2019-03-31,First Class,Customer 51,Consumer,Florida,United States,Technology,Machines,Printer A4,34.47,6,102.67
+118,CA-100117,2019-03-27,2019-03-31,Same Day,Customer 165,Corporate,Washington,United States,Technology,Accessories,Bluetooth Headset,368.54,8,313.08
+119,CA-100118,2019-03-28,2019-03-29,First Class,Customer 85,Home Office,Georgia,United States,Office Supplies,Storage,Plastic Crate,1345.02,7,234.96
+120,CA-100119,2019-03-28,2019-04-02,Same Day,Customer 11,Corporate,Ohio,United States,Furniture,Bookcases,Wooden Shelf,966.17,2,351.7
+121,CA-100120,2019-03-29,2019-04-04,Same Day,Customer 222,Consumer,Texas,United States,Office Supplies,Storage,Plastic Crate,56.17,4,230.87
+122,CA-100121,2019-03-30,2019-04-05,Same Day,Customer 59,Corporate,Ohio,United States,Furniture,Bookcases,Wooden Shelf,1461.95,8,1.41
+123,CA-100122,2019-03-31,2019-04-05,Second Class,Customer 359,Consumer,Illinois,United States,Furniture,Tables,Wood Table,771.12,9,193.74
+124,CA-100123,2019-03-31,2019-04-03,Standard Class,Customer 146,Consumer,Texas,United States,Office Supplies,Storage,Filing Box,1476.68,2,72.54
+125,CA-100124,2019-04-01,2019-04-05,First Class,Customer 117,Corporate,Illinois,United States,Furniture,Tables,Meeting Table,833.5,9,173.86
+126,CA-100125,2019-04-02,2019-04-07,Second Class,Customer 309,Home Office,Texas,United States,Furniture,Bookcases,Steel Bookcase,403.42,8,62.83
+127,CA-100126,2019-04-03,2019-04-06,Second Class,Customer 307,Consumer,Florida,United States,Furniture,Chairs,Leather Chair,609.55,2,24.83
+128,CA-100127,2019-04-03,2019-04-07,Second Class,Customer 187,Home Office,Georgia,United States,Technology,Accessories,Bluetooth Headset,587.0,8,146.74
+129,CA-100128,2019-04-04,2019-04-09,Same Day,Customer 289,Corporate,Florida,United States,Technology,Accessories,USB Cable,597.99,8,371.57
+130,CA-100129,2019-04-05,2019-04-10,First Class,Customer 482,Consumer,Texas,United States,Technology,Machines,Printer A4,1263.09,1,173.36
+131,CA-100130,2019-04-05,2019-04-10,First Class,Customer 104,Corporate,California,United States,Office Supplies,Paper,Copy Paper 500pk,117.33,1,135.76
+132,CA-100131,2019-04-06,2019-04-08,Same Day,Customer 275,Consumer,Florida,United States,Technology,Machines,Printer A4,121.26,3,72.47
+133,CA-100132,2019-04-07,2019-04-11,Standard Class,Customer 80,Home Office,Georgia,United States,Technology,Machines,Printer A4,209.54,9,150.7
+134,CA-100133,2019-04-08,2019-04-09,Standard Class,Customer 89,Home Office,New York,United States,Technology,Phones,Smartphone X,989.88,6,236.75
+135,CA-100134,2019-04-08,2019-04-10,Second Class,Customer 86,Corporate,Ohio,United States,Office Supplies,Paper,Copy Paper 500pk,1006.53,7,399.71
+136,CA-100135,2019-04-09,2019-04-11,First Class,Customer 215,Consumer,Texas,United States,Office Supplies,Storage,Plastic Crate,1097.88,3,365.98
+137,CA-100136,2019-04-10,2019-04-11,Standard Class,Customer 159,Home Office,Florida,United States,Technology,Accessories,USB Cable,1267.6,2,185.1
+138,CA-100137,2019-04-11,2019-04-15,First Class,Customer 15,Consumer,Florida,United States,Furniture,Tables,Wood Table,1045.95,8,148.46
+139,CA-100138,2019-04-11,2019-04-13,Same Day,Customer 382,Corporate,Ohio,United States,Furniture,Tables,Wood Table,1108.09,1,348.69
+140,CA-100139,2019-04-12,2019-04-14,Same Day,Customer 96,Home Office,New York,United States,Technology,Accessories,USB Cable,36.8,7,33.46
+141,CA-100140,2019-04-13,2019-04-18,Same Day,Customer 185,Home Office,California,United States,Technology,Accessories,USB Cable,83.76,1,130.87
+142,CA-100141,2019-04-14,2019-04-20,Second Class,Customer 3,Consumer,Illinois,United States,Office Supplies,Binders,3-Ring Binder,507.87,4,281.91
+143,CA-100142,2019-04-14,2019-04-15,Second Class,Customer 494,Home Office,California,United States,Office Supplies,Binders,Heavy Duty Binder,1074.75,5,-31.06
+144,CA-100143,2019-04-15,2019-04-18,Same Day,Customer 198,Home Office,Georgia,United States,Technology,Phones,Smartphone X,1021.07,5,303.86
+145,CA-100144,2019-04-16,2019-04-20,Same Day,Customer 59,Consumer,Ohio,United States,Technology,Accessories,USB Cable,703.77,2,25.17
+146,CA-100145,2019-04-16,2019-04-17,Second Class,Customer 259,Corporate,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,771.47,2,122.84
+147,CA-100146,2019-04-17,2019-04-19,Second Class,Customer 61,Home Office,Texas,United States,Furniture,Tables,Wood Table,328.4,9,367.49
+148,CA-100147,2019-04-18,2019-04-21,Standard Class,Customer 269,Consumer,Ohio,United States,Technology,Accessories,USB Cable,1045.55,8,353.85
+149,CA-100148,2019-04-19,2019-04-22,Same Day,Customer 29,Consumer,New York,United States,Furniture,Chairs,Leather Chair,1290.89,9,126.03
+150,CA-100149,2019-04-19,2019-04-22,First Class,Customer 226,Home Office,Illinois,United States,Furniture,Tables,Meeting Table,57.96,8,369.22
+151,CA-100150,2019-04-20,2019-04-25,Same Day,Customer 453,Consumer,California,United States,Technology,Phones,Basic Phone,746.33,6,382.95
+152,CA-100151,2019-04-21,2019-04-23,Same Day,Customer 347,Consumer,Washington,United States,Office Supplies,Art,Marker Set,723.48,3,321.11
+153,CA-100152,2019-04-22,2019-04-25,First Class,Customer 304,Consumer,Washington,United States,Furniture,Tables,Meeting Table,1197.15,8,60.38
+154,CA-100153,2019-04-22,2019-04-28,Same Day,Customer 7,Consumer,New York,United States,Technology,Phones,Smartphone X,1395.49,4,228.38
+155,CA-100154,2019-04-23,2019-04-26,Second Class,Customer 158,Home Office,Ohio,United States,Furniture,Tables,Wood Table,48.72,7,-47.68
+156,CA-100155,2019-04-24,2019-04-29,Standard Class,Customer 155,Consumer,California,United States,Office Supplies,Art,Sketch Pad,1249.04,7,36.91
+157,CA-100156,2019-04-24,2019-04-30,First Class,Customer 414,Home Office,Texas,United States,Furniture,Bookcases,Wooden Shelf,952.84,8,318.41
+158,CA-100157,2019-04-25,2019-04-29,Same Day,Customer 352,Corporate,Florida,United States,Furniture,Tables,Wood Table,591.27,5,-3.87
+159,CA-100158,2019-04-26,2019-04-28,Same Day,Customer 210,Corporate,Illinois,United States,Technology,Phones,Basic Phone,105.69,6,105.65
+160,CA-100159,2019-04-27,2019-05-01,First Class,Customer 29,Home Office,California,United States,Technology,Phones,Basic Phone,1125.73,3,217.48
+161,CA-100160,2019-04-27,2019-05-03,Standard Class,Customer 285,Consumer,New York,United States,Office Supplies,Storage,Plastic Crate,1229.08,7,150.66
+162,CA-100161,2019-04-28,2019-05-04,Same Day,Customer 22,Home Office,New York,United States,Furniture,Chairs,Recliner,792.9,4,327.98
+163,CA-100162,2019-04-29,2019-05-04,First Class,Customer 84,Corporate,New York,United States,Technology,Phones,Basic Phone,230.83,5,359.29
+164,CA-100163,2019-04-30,2019-05-05,First Class,Customer 320,Consumer,California,United States,Furniture,Chairs,Recliner,471.37,6,53.48
+165,CA-100164,2019-04-30,2019-05-01,Second Class,Customer 93,Consumer,Georgia,United States,Office Supplies,Storage,Filing Box,712.45,8,21.66
+166,CA-100165,2019-05-01,2019-05-05,Second Class,Customer 24,Corporate,New York,United States,Technology,Machines,Fax Machine,797.88,7,231.8
+167,CA-100166,2019-05-02,2019-05-06,Same Day,Customer 228,Consumer,Illinois,United States,Office Supplies,Storage,Plastic Crate,6.84,7,6.33
+168,CA-100167,2019-05-03,2019-05-06,Same Day,Customer 205,Consumer,Georgia,United States,Furniture,Bookcases,Wooden Shelf,875.05,5,215.62
+169,CA-100168,2019-05-03,2019-05-08,Second Class,Customer 289,Corporate,California,United States,Furniture,Tables,Meeting Table,591.78,6,81.25
+170,CA-100169,2019-05-04,2019-05-10,Same Day,Customer 463,Corporate,Illinois,United States,Technology,Accessories,Bluetooth Headset,161.87,1,-3.74
+171,CA-100170,2019-05-05,2019-05-06,Second Class,Customer 461,Corporate,California,United States,Furniture,Tables,Meeting Table,19.61,1,182.97
+172,CA-100171,2019-05-05,2019-05-11,Standard Class,Customer 498,Home Office,Texas,United States,Furniture,Tables,Meeting Table,486.53,6,205.39
+173,CA-100172,2019-05-06,2019-05-07,Standard Class,Customer 73,Home Office,Ohio,United States,Office Supplies,Storage,Filing Box,161.33,3,353.3
+174,CA-100173,2019-05-07,2019-05-11,Standard Class,Customer 111,Home Office,Ohio,United States,Furniture,Tables,Meeting Table,1307.1,2,231.39
+175,CA-100174,2019-05-08,2019-05-10,First Class,Customer 3,Home Office,California,United States,Technology,Machines,Fax Machine,831.74,6,317.78
+176,CA-100175,2019-05-08,2019-05-09,Second Class,Customer 243,Corporate,New York,United States,Office Supplies,Binders,3-Ring Binder,1088.62,7,242.63
+177,CA-100176,2019-05-09,2019-05-12,Same Day,Customer 82,Corporate,Texas,United States,Technology,Accessories,USB Cable,1117.7,7,145.14
+178,CA-100177,2019-05-10,2019-05-14,Standard Class,Customer 243,Home Office,Washington,United States,Technology,Accessories,Bluetooth Headset,1494.52,9,171.97
+179,CA-100178,2019-05-11,2019-05-17,Second Class,Customer 159,Corporate,Washington,United States,Furniture,Tables,Wood Table,309.35,7,158.18
+180,CA-100179,2019-05-11,2019-05-12,Same Day,Customer 250,Consumer,Texas,United States,Furniture,Tables,Meeting Table,759.74,2,340.16
+181,CA-100180,2019-05-12,2019-05-15,Standard Class,Customer 246,Consumer,Florida,United States,Office Supplies,Storage,Filing Box,1190.47,7,74.57
+182,CA-100181,2019-05-13,2019-05-17,Same Day,Customer 478,Home Office,Texas,United States,Technology,Phones,Basic Phone,949.18,1,9.21
+183,CA-100182,2019-05-13,2019-05-14,Standard Class,Customer 316,Consumer,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,275.56,5,-18.89
+184,CA-100183,2019-05-14,2019-05-15,First Class,Customer 345,Consumer,Florida,United States,Office Supplies,Art,Marker Set,542.05,2,-7.13
+185,CA-100184,2019-05-15,2019-05-19,Second Class,Customer 407,Home Office,Ohio,United States,Office Supplies,Storage,Plastic Crate,18.5,1,298.06
+186,CA-100185,2019-05-16,2019-05-20,Same Day,Customer 171,Consumer,California,United States,Technology,Accessories,Bluetooth Headset,665.83,9,143.9
+187,CA-100186,2019-05-16,2019-05-20,Second Class,Customer 305,Consumer,Georgia,United States,Office Supplies,Art,Sketch Pad,59.82,5,110.53
+188,CA-100187,2019-05-17,2019-05-19,Second Class,Customer 293,Corporate,Washington,United States,Technology,Machines,Fax Machine,312.73,4,71.39
+189,CA-100188,2019-05-18,2019-05-19,Second Class,Customer 179,Corporate,Florida,United States,Furniture,Bookcases,Steel Bookcase,681.04,5,-10.15
+190,CA-100189,2019-05-19,2019-05-24,Second Class,Customer 39,Home Office,Georgia,United States,Office Supplies,Art,Marker Set,722.45,2,95.41
+191,CA-100190,2019-05-19,2019-05-25,Second Class,Customer 308,Corporate,Texas,United States,Technology,Machines,Fax Machine,517.27,6,12.84
+192,CA-100191,2019-05-20,2019-05-26,Second Class,Customer 495,Corporate,Ohio,United States,Technology,Accessories,Bluetooth Headset,145.38,8,20.27
+193,CA-100192,2019-05-21,2019-05-23,Same Day,Customer 303,Consumer,Florida,United States,Office Supplies,Paper,Copy Paper 500pk,1468.05,2,59.87
+194,CA-100193,2019-05-22,2019-05-28,Second Class,Customer 304,Consumer,California,United States,Technology,Phones,Basic Phone,1378.42,1,47.05
+195,CA-100194,2019-05-22,2019-05-23,Second Class,Customer 89,Consumer,California,United States,Office Supplies,Binders,Heavy Duty Binder,243.13,6,93.15
+196,CA-100195,2019-05-23,2019-05-29,Standard Class,Customer 132,Corporate,New York,United States,Furniture,Chairs,Recliner,1108.98,4,242.73
+197,CA-100196,2019-05-24,2019-05-27,Second Class,Customer 344,Corporate,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,1317.45,7,146.01
+198,CA-100197,2019-05-24,2019-05-27,Same Day,Customer 93,Consumer,California,United States,Technology,Phones,Smartphone X,490.26,7,203.55
+199,CA-100198,2019-05-25,2019-05-31,Standard Class,Customer 450,Corporate,California,United States,Furniture,Chairs,Recliner,344.77,3,25.8
+200,CA-100199,2019-05-26,2019-05-31,Second Class,Customer 154,Consumer,Florida,United States,Technology,Phones,Basic Phone,1427.46,2,165.63
+201,CA-100200,2019-05-27,2019-06-02,Standard Class,Customer 498,Home Office,New York,United States,Furniture,Tables,Meeting Table,872.36,4,223.56
+202,CA-100201,2019-05-27,2019-05-28,Same Day,Customer 203,Home Office,Ohio,United States,Furniture,Chairs,Recliner,649.14,5,354.11
+203,CA-100202,2019-05-28,2019-06-01,Standard Class,Customer 27,Consumer,Ohio,United States,Furniture,Chairs,Leather Chair,295.86,4,65.55
+204,CA-100203,2019-05-29,2019-06-02,Standard Class,Customer 345,Corporate,New York,United States,Technology,Accessories,USB Cable,1077.87,2,72.68
+205,CA-100204,2019-05-30,2019-05-31,Standard Class,Customer 445,Corporate,Georgia,United States,Technology,Machines,Fax Machine,276.25,7,82.88
+206,CA-100205,2019-05-30,2019-06-02,Second Class,Customer 375,Corporate,Illinois,United States,Office Supplies,Storage,Filing Box,827.59,8,186.92
+207,CA-100206,2019-05-31,2019-06-02,Second Class,Customer 125,Corporate,Georgia,United States,Furniture,Tables,Meeting Table,345.98,9,240.97
+208,CA-100207,2019-06-01,2019-06-05,Same Day,Customer 167,Corporate,California,United States,Furniture,Tables,Wood Table,1171.89,2,279.38
+209,CA-100208,2019-06-01,2019-06-02,First Class,Customer 108,Corporate,California,United States,Office Supplies,Storage,Filing Box,228.81,7,213.97
+210,CA-100209,2019-06-02,2019-06-06,First Class,Customer 160,Home Office,Texas,United States,Technology,Phones,Smartphone X,271.78,5,238.89
+211,CA-100210,2019-06-03,2019-06-06,First Class,Customer 85,Corporate,New York,United States,Furniture,Tables,Wood Table,893.74,9,394.5
+212,CA-100211,2019-06-04,2019-06-08,Standard Class,Customer 19,Corporate,Illinois,United States,Office Supplies,Binders,3-Ring Binder,1077.81,1,-42.88
+213,CA-100212,2019-06-04,2019-06-05,Same Day,Customer 387,Consumer,Georgia,United States,Office Supplies,Art,Marker Set,1160.07,4,-11.45
+214,CA-100213,2019-06-05,2019-06-09,Standard Class,Customer 444,Consumer,Florida,United States,Furniture,Bookcases,Wooden Shelf,535.72,4,149.08
+215,CA-100214,2019-06-06,2019-06-10,Second Class,Customer 58,Home Office,Illinois,United States,Technology,Phones,Basic Phone,1320.72,2,256.06
+216,CA-100215,2019-06-07,2019-06-09,First Class,Customer 286,Corporate,Florida,United States,Office Supplies,Binders,3-Ring Binder,570.82,6,201.0
+217,CA-100216,2019-06-07,2019-06-09,Standard Class,Customer 158,Consumer,Ohio,United States,Office Supplies,Art,Marker Set,267.08,9,26.72
+218,CA-100217,2019-06-08,2019-06-14,Second Class,Customer 468,Consumer,California,United States,Furniture,Bookcases,Wooden Shelf,576.88,7,129.69
+219,CA-100218,2019-06-09,2019-06-10,Second Class,Customer 272,Corporate,Florida,United States,Office Supplies,Paper,Premium Paper,937.26,2,304.56
+220,CA-100219,2019-06-10,2019-06-12,Second Class,Customer 341,Corporate,New York,United States,Office Supplies,Paper,Premium Paper,180.89,7,68.4
+221,CA-100220,2019-06-10,2019-06-12,Same Day,Customer 466,Home Office,Illinois,United States,Furniture,Chairs,Ergonomic Chair,461.76,4,75.87
+222,CA-100221,2019-06-11,2019-06-15,First Class,Customer 49,Corporate,Illinois,United States,Technology,Accessories,Bluetooth Headset,864.01,5,125.97
+223,CA-100222,2019-06-12,2019-06-16,Standard Class,Customer 73,Home Office,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,1013.08,6,13.58
+224,CA-100223,2019-06-12,2019-06-14,Same Day,Customer 266,Consumer,Texas,United States,Technology,Accessories,Bluetooth Headset,1043.95,2,380.8
+225,CA-100224,2019-06-13,2019-06-19,Standard Class,Customer 381,Home Office,New York,United States,Furniture,Chairs,Leather Chair,474.02,1,222.81
+226,CA-100225,2019-06-14,2019-06-16,Same Day,Customer 25,Home Office,Florida,United States,Furniture,Tables,Wood Table,1001.13,2,-19.32
+227,CA-100226,2019-06-15,2019-06-21,Same Day,Customer 349,Home Office,Illinois,United States,Furniture,Chairs,Recliner,761.68,2,74.99
+228,CA-100227,2019-06-15,2019-06-17,Standard Class,Customer 345,Corporate,Illinois,United States,Office Supplies,Art,Marker Set,232.28,3,204.0
+229,CA-100228,2019-06-16,2019-06-17,First Class,Customer 149,Consumer,Florida,United States,Technology,Accessories,Bluetooth Headset,931.15,9,143.65
+230,CA-100229,2019-06-17,2019-06-18,Second Class,Customer 359,Consumer,Florida,United States,Office Supplies,Binders,3-Ring Binder,270.76,1,179.24
+231,CA-100230,2019-06-18,2019-06-23,First Class,Customer 7,Home Office,Florida,United States,Office Supplies,Storage,Filing Box,200.41,4,132.16
+232,CA-100231,2019-06-18,2019-06-20,Standard Class,Customer 219,Consumer,Illinois,United States,Office Supplies,Binders,3-Ring Binder,1101.75,6,383.72
+233,CA-100232,2019-06-19,2019-06-20,Second Class,Customer 213,Corporate,Texas,United States,Office Supplies,Storage,Plastic Crate,1141.63,8,190.89
+234,CA-100233,2019-06-20,2019-06-21,Same Day,Customer 395,Home Office,Washington,United States,Furniture,Chairs,Ergonomic Chair,1203.3,4,117.13
+235,CA-100234,2019-06-20,2019-06-24,Standard Class,Customer 232,Home Office,California,United States,Technology,Phones,Basic Phone,195.16,2,96.1
+236,CA-100235,2019-06-21,2019-06-22,Same Day,Customer 393,Consumer,California,United States,Furniture,Chairs,Leather Chair,591.63,1,379.9
+237,CA-100236,2019-06-22,2019-06-26,Same Day,Customer 277,Home Office,Ohio,United States,Office Supplies,Art,Sketch Pad,385.73,2,-32.71
+238,CA-100237,2019-06-23,2019-06-27,First Class,Customer 344,Consumer,New York,United States,Office Supplies,Art,Marker Set,677.94,1,226.27
+239,CA-100238,2019-06-23,2019-06-26,Second Class,Customer 109,Home Office,Georgia,United States,Furniture,Chairs,Recliner,1021.94,8,-11.84
+240,CA-100239,2019-06-24,2019-06-30,Same Day,Customer 139,Home Office,New York,United States,Technology,Phones,Smartphone X,765.33,8,108.96
+241,CA-100240,2019-06-25,2019-07-01,Same Day,Customer 8,Corporate,Illinois,United States,Technology,Machines,Fax Machine,535.49,5,197.33
+242,CA-100241,2019-06-26,2019-06-28,First Class,Customer 434,Home Office,California,United States,Technology,Phones,Smartphone X,1174.81,8,231.1
+243,CA-100242,2019-06-26,2019-07-02,First Class,Customer 370,Corporate,Washington,United States,Office Supplies,Art,Sketch Pad,108.54,9,188.64
+244,CA-100243,2019-06-27,2019-06-28,Same Day,Customer 402,Home Office,California,United States,Technology,Accessories,USB Cable,731.59,2,7.64
+245,CA-100244,2019-06-28,2019-07-02,Standard Class,Customer 468,Consumer,Florida,United States,Furniture,Bookcases,Wooden Shelf,661.91,9,23.66
+246,CA-100245,2019-06-29,2019-07-05,First Class,Customer 39,Consumer,Florida,United States,Technology,Accessories,Bluetooth Headset,970.49,3,252.15
+247,CA-100246,2019-06-29,2019-07-05,Same Day,Customer 238,Home Office,Ohio,United States,Furniture,Bookcases,Wooden Shelf,955.93,5,390.28
+248,CA-100247,2019-06-30,2019-07-05,Standard Class,Customer 258,Consumer,Washington,United States,Technology,Accessories,USB Cable,1477.08,6,192.8
+249,CA-100248,2019-07-01,2019-07-05,Second Class,Customer 278,Home Office,Washington,United States,Technology,Machines,Fax Machine,324.2,3,17.8
+250,CA-100249,2019-07-01,2019-07-07,First Class,Customer 108,Home Office,California,United States,Furniture,Chairs,Recliner,449.83,3,18.21
+251,CA-100250,2019-07-02,2019-07-07,First Class,Customer 449,Home Office,Georgia,United States,Furniture,Bookcases,Wooden Shelf,695.03,8,61.01
+252,CA-100251,2019-07-03,2019-07-06,First Class,Customer 66,Consumer,Georgia,United States,Office Supplies,Binders,3-Ring Binder,469.84,5,279.88
+253,CA-100252,2019-07-04,2019-07-10,Standard Class,Customer 121,Corporate,Washington,United States,Furniture,Chairs,Leather Chair,1272.83,6,324.71
+254,CA-100253,2019-07-04,2019-07-07,Second Class,Customer 186,Home Office,Washington,United States,Furniture,Bookcases,Wooden Shelf,227.59,7,161.64
+255,CA-100254,2019-07-05,2019-07-11,Same Day,Customer 359,Consumer,Texas,United States,Office Supplies,Art,Sketch Pad,891.6,5,248.37
+256,CA-100255,2019-07-06,2019-07-10,Second Class,Customer 14,Home Office,Georgia,United States,Office Supplies,Binders,Heavy Duty Binder,276.07,4,131.05
+257,CA-100256,2019-07-07,2019-07-09,Standard Class,Customer 82,Home Office,Ohio,United States,Furniture,Tables,Wood Table,1055.9,8,221.57
+258,CA-100257,2019-07-07,2019-07-11,Standard Class,Customer 314,Corporate,Washington,United States,Technology,Phones,Smartphone X,120.2,6,262.94
+259,CA-100258,2019-07-08,2019-07-09,Standard Class,Customer 319,Consumer,New York,United States,Technology,Machines,Fax Machine,563.33,7,280.98
+260,CA-100259,2019-07-09,2019-07-10,Standard Class,Customer 260,Home Office,New York,United States,Technology,Machines,Printer A4,1101.76,6,239.15
+261,CA-100260,2019-07-09,2019-07-14,Second Class,Customer 61,Corporate,Texas,United States,Technology,Accessories,Bluetooth Headset,1260.5,7,207.34
+262,CA-100261,2019-07-10,2019-07-11,First Class,Customer 365,Home Office,Washington,United States,Technology,Phones,Smartphone X,41.17,6,72.88
+263,CA-100262,2019-07-11,2019-07-16,Same Day,Customer 49,Consumer,Texas,United States,Technology,Accessories,Bluetooth Headset,647.34,3,119.61
+264,CA-100263,2019-07-12,2019-07-15,Second Class,Customer 280,Consumer,Florida,United States,Furniture,Tables,Meeting Table,125.5,7,356.76
+265,CA-100264,2019-07-12,2019-07-13,Same Day,Customer 213,Corporate,Georgia,United States,Office Supplies,Paper,Premium Paper,341.71,9,288.12
+266,CA-100265,2019-07-13,2019-07-19,Same Day,Customer 394,Corporate,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,396.25,3,74.03
+267,CA-100266,2019-07-14,2019-07-17,Same Day,Customer 338,Corporate,New York,United States,Office Supplies,Paper,Copy Paper 500pk,405.87,9,169.41
+268,CA-100267,2019-07-15,2019-07-17,Same Day,Customer 248,Home Office,Florida,United States,Furniture,Chairs,Leather Chair,619.59,7,-11.11
+269,CA-100268,2019-07-15,2019-07-16,Second Class,Customer 314,Consumer,Texas,United States,Technology,Machines,Printer A4,83.13,8,67.07
+270,CA-100269,2019-07-16,2019-07-19,Second Class,Customer 341,Consumer,Washington,United States,Furniture,Bookcases,Steel Bookcase,301.16,8,102.22
+271,CA-100270,2019-07-17,2019-07-18,Second Class,Customer 152,Consumer,Washington,United States,Furniture,Chairs,Leather Chair,1081.41,9,332.78
+272,CA-100271,2019-07-18,2019-07-19,Standard Class,Customer 454,Corporate,Illinois,United States,Office Supplies,Art,Sketch Pad,816.11,7,268.53
+273,CA-100272,2019-07-18,2019-07-19,Standard Class,Customer 330,Corporate,Georgia,United States,Office Supplies,Paper,Premium Paper,252.83,2,248.88
+274,CA-100273,2019-07-19,2019-07-25,Same Day,Customer 59,Corporate,New York,United States,Technology,Phones,Smartphone X,820.42,8,304.14
+275,CA-100274,2019-07-20,2019-07-22,First Class,Customer 68,Corporate,Florida,United States,Technology,Machines,Printer A4,306.04,7,342.46
+276,CA-100275,2019-07-20,2019-07-26,First Class,Customer 381,Consumer,Georgia,United States,Office Supplies,Storage,Filing Box,193.75,6,22.73
+277,CA-100276,2019-07-21,2019-07-27,First Class,Customer 456,Consumer,Texas,United States,Office Supplies,Art,Sketch Pad,839.18,2,-20.66
+278,CA-100277,2019-07-22,2019-07-25,First Class,Customer 197,Home Office,New York,United States,Technology,Accessories,Bluetooth Headset,986.89,9,128.82
+279,CA-100278,2019-07-23,2019-07-28,Same Day,Customer 55,Consumer,Ohio,United States,Office Supplies,Art,Sketch Pad,538.22,9,209.92
+280,CA-100279,2019-07-23,2019-07-25,First Class,Customer 336,Home Office,Washington,United States,Technology,Accessories,USB Cable,782.68,4,201.02
+281,CA-100280,2019-07-24,2019-07-25,First Class,Customer 8,Consumer,Georgia,United States,Technology,Machines,Fax Machine,257.44,6,13.32
+282,CA-100281,2019-07-25,2019-07-26,Same Day,Customer 395,Corporate,Ohio,United States,Technology,Phones,Basic Phone,1198.9,6,335.59
+283,CA-100282,2019-07-26,2019-07-28,Same Day,Customer 412,Corporate,Texas,United States,Furniture,Bookcases,Steel Bookcase,1476.24,5,276.33
+284,CA-100283,2019-07-26,2019-07-27,Same Day,Customer 281,Corporate,Texas,United States,Technology,Machines,Printer A4,199.09,5,201.89
+285,CA-100284,2019-07-27,2019-07-29,Standard Class,Customer 211,Consumer,New York,United States,Office Supplies,Binders,3-Ring Binder,1460.32,9,318.58
+286,CA-100285,2019-07-28,2019-08-03,First Class,Customer 76,Corporate,Texas,United States,Office Supplies,Storage,Filing Box,691.6,5,64.44
+287,CA-100286,2019-07-28,2019-07-29,First Class,Customer 431,Corporate,Texas,United States,Furniture,Tables,Meeting Table,1080.02,3,13.89
+288,CA-100287,2019-07-29,2019-08-02,First Class,Customer 350,Home Office,New York,United States,Technology,Phones,Smartphone X,933.29,6,282.13
+289,CA-100288,2019-07-30,2019-08-03,First Class,Customer 423,Corporate,California,United States,Technology,Phones,Basic Phone,1110.25,2,96.3
+290,CA-100289,2019-07-31,2019-08-01,First Class,Customer 294,Home Office,Ohio,United States,Furniture,Bookcases,Steel Bookcase,120.23,3,262.37
+291,CA-100290,2019-07-31,2019-08-04,Second Class,Customer 39,Consumer,New York,United States,Furniture,Bookcases,Steel Bookcase,459.4,4,372.24
+292,CA-100291,2019-08-01,2019-08-04,First Class,Customer 354,Corporate,Illinois,United States,Furniture,Bookcases,Wooden Shelf,977.9,6,251.83
+293,CA-100292,2019-08-02,2019-08-08,First Class,Customer 84,Consumer,California,United States,Office Supplies,Art,Marker Set,822.24,3,135.74
+294,CA-100293,2019-08-03,2019-08-06,First Class,Customer 426,Home Office,California,United States,Office Supplies,Binders,Heavy Duty Binder,423.66,9,81.5
+295,CA-100294,2019-08-03,2019-08-06,First Class,Customer 398,Corporate,Washington,United States,Furniture,Bookcases,Wooden Shelf,1091.37,7,189.7
+296,CA-100295,2019-08-04,2019-08-05,Standard Class,Customer 203,Consumer,New York,United States,Furniture,Chairs,Leather Chair,73.95,1,160.95
+297,CA-100296,2019-08-05,2019-08-09,Same Day,Customer 2,Consumer,Washington,United States,Furniture,Bookcases,Wooden Shelf,1116.07,4,-20.98
+298,CA-100297,2019-08-06,2019-08-12,Second Class,Customer 432,Corporate,Florida,United States,Office Supplies,Binders,3-Ring Binder,1483.6,7,189.09
+299,CA-100298,2019-08-06,2019-08-11,Same Day,Customer 276,Consumer,New York,United States,Technology,Machines,Fax Machine,1184.8,5,184.65
+300,CA-100299,2019-08-07,2019-08-08,Standard Class,Customer 216,Consumer,Georgia,United States,Furniture,Chairs,Ergonomic Chair,790.23,9,251.14
+301,CA-100300,2019-08-08,2019-08-09,First Class,Customer 26,Consumer,Illinois,United States,Furniture,Bookcases,Steel Bookcase,127.9,6,145.57
+302,CA-100301,2019-08-08,2019-08-12,Same Day,Customer 260,Corporate,Florida,United States,Furniture,Bookcases,Wooden Shelf,889.59,3,56.85
+303,CA-100302,2019-08-09,2019-08-10,Second Class,Customer 72,Home Office,Illinois,United States,Furniture,Bookcases,Wooden Shelf,397.7,8,220.29
+304,CA-100303,2019-08-10,2019-08-13,Same Day,Customer 362,Consumer,California,United States,Office Supplies,Binders,3-Ring Binder,9.37,6,-29.46
+305,CA-100304,2019-08-11,2019-08-15,Same Day,Customer 177,Consumer,Washington,United States,Furniture,Chairs,Ergonomic Chair,935.67,3,151.36
+306,CA-100305,2019-08-11,2019-08-15,Second Class,Customer 90,Home Office,Washington,United States,Office Supplies,Paper,Premium Paper,79.0,8,-33.48
+307,CA-100306,2019-08-12,2019-08-13,Same Day,Customer 37,Consumer,California,United States,Furniture,Chairs,Leather Chair,598.21,6,369.29
+308,CA-100307,2019-08-13,2019-08-18,Same Day,Customer 267,Corporate,New York,United States,Furniture,Chairs,Recliner,1320.39,7,343.4
+309,CA-100308,2019-08-14,2019-08-17,Same Day,Customer 72,Consumer,Washington,United States,Technology,Phones,Smartphone X,415.72,1,125.44
+310,CA-100309,2019-08-14,2019-08-19,Same Day,Customer 153,Home Office,Illinois,United States,Furniture,Chairs,Ergonomic Chair,1236.57,7,379.31
+311,CA-100310,2019-08-15,2019-08-17,Standard Class,Customer 450,Corporate,California,United States,Technology,Accessories,Bluetooth Headset,1245.23,1,221.71
+312,CA-100311,2019-08-16,2019-08-17,Same Day,Customer 378,Home Office,Ohio,United States,Technology,Accessories,Bluetooth Headset,185.93,8,288.03
+313,CA-100312,2019-08-16,2019-08-19,First Class,Customer 461,Corporate,Illinois,United States,Furniture,Bookcases,Wooden Shelf,1004.52,9,240.9
+314,CA-100313,2019-08-17,2019-08-21,Standard Class,Customer 155,Consumer,Texas,United States,Office Supplies,Storage,Filing Box,178.03,7,343.16
+315,CA-100314,2019-08-18,2019-08-19,Standard Class,Customer 268,Home Office,New York,United States,Furniture,Tables,Wood Table,803.28,8,319.01
+316,CA-100315,2019-08-19,2019-08-20,First Class,Customer 223,Consumer,Ohio,United States,Furniture,Bookcases,Steel Bookcase,602.06,5,5.35
+317,CA-100316,2019-08-19,2019-08-24,First Class,Customer 73,Consumer,Illinois,United States,Furniture,Tables,Meeting Table,584.15,2,131.75
+318,CA-100317,2019-08-20,2019-08-24,First Class,Customer 41,Home Office,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,343.29,3,152.56
+319,CA-100318,2019-08-21,2019-08-23,Same Day,Customer 156,Consumer,Ohio,United States,Technology,Accessories,Bluetooth Headset,903.61,4,126.84
+320,CA-100319,2019-08-22,2019-08-26,Standard Class,Customer 476,Home Office,New York,United States,Furniture,Chairs,Ergonomic Chair,1420.23,3,-38.55
+321,CA-100320,2019-08-22,2019-08-27,Same Day,Customer 418,Corporate,California,United States,Technology,Machines,Printer A4,617.4,1,-4.43
+322,CA-100321,2019-08-23,2019-08-26,First Class,Customer 45,Corporate,New York,United States,Technology,Phones,Smartphone X,1458.18,8,389.85
+323,CA-100322,2019-08-24,2019-08-27,Second Class,Customer 399,Consumer,Illinois,United States,Office Supplies,Binders,3-Ring Binder,585.04,3,-39.49
+324,CA-100323,2019-08-25,2019-08-31,Same Day,Customer 274,Consumer,California,United States,Office Supplies,Paper,Premium Paper,178.63,5,163.3
+325,CA-100324,2019-08-25,2019-08-31,Same Day,Customer 69,Consumer,California,United States,Furniture,Chairs,Recliner,1441.9,4,-36.08
+326,CA-100325,2019-08-26,2019-08-29,First Class,Customer 42,Corporate,Georgia,United States,Furniture,Chairs,Leather Chair,256.66,5,325.14
+327,CA-100326,2019-08-27,2019-08-31,First Class,Customer 385,Home Office,Georgia,United States,Furniture,Bookcases,Wooden Shelf,91.18,5,384.89
+328,CA-100327,2019-08-27,2019-08-28,First Class,Customer 252,Corporate,Georgia,United States,Furniture,Bookcases,Steel Bookcase,941.22,4,130.8
+329,CA-100328,2019-08-28,2019-09-01,Second Class,Customer 145,Consumer,Florida,United States,Office Supplies,Paper,Premium Paper,932.89,5,278.87
+330,CA-100329,2019-08-29,2019-09-04,Second Class,Customer 47,Corporate,Washington,United States,Office Supplies,Storage,Plastic Crate,1446.22,5,219.6
+331,CA-100330,2019-08-30,2019-08-31,Standard Class,Customer 12,Corporate,California,United States,Office Supplies,Storage,Plastic Crate,191.61,1,256.34
+332,CA-100331,2019-08-30,2019-09-01,Same Day,Customer 102,Home Office,California,United States,Technology,Machines,Fax Machine,1471.58,4,338.6
+333,CA-100332,2019-08-31,2019-09-01,First Class,Customer 437,Corporate,New York,United States,Office Supplies,Art,Marker Set,582.88,9,113.02
+334,CA-100333,2019-09-01,2019-09-04,Same Day,Customer 329,Consumer,California,United States,Office Supplies,Art,Marker Set,905.16,4,312.97
+335,CA-100334,2019-09-02,2019-09-05,First Class,Customer 325,Consumer,Ohio,United States,Furniture,Chairs,Ergonomic Chair,1340.17,3,90.35
+336,CA-100335,2019-09-02,2019-09-07,Standard Class,Customer 171,Home Office,Illinois,United States,Office Supplies,Paper,Copy Paper 500pk,1102.37,2,164.58
+337,CA-100336,2019-09-03,2019-09-06,Same Day,Customer 286,Consumer,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,452.6,2,100.03
+338,CA-100337,2019-09-04,2019-09-10,First Class,Customer 67,Consumer,Florida,United States,Technology,Machines,Printer A4,304.97,1,-9.58
+339,CA-100338,2019-09-04,2019-09-08,Same Day,Customer 201,Home Office,California,United States,Furniture,Chairs,Ergonomic Chair,108.2,8,371.69
+340,CA-100339,2019-09-05,2019-09-11,Same Day,Customer 260,Corporate,Ohio,United States,Technology,Accessories,Bluetooth Headset,137.46,9,275.42
+341,CA-100340,2019-09-06,2019-09-09,First Class,Customer 358,Corporate,Georgia,United States,Office Supplies,Storage,Plastic Crate,825.95,2,-47.26
+342,CA-100341,2019-09-07,2019-09-09,Standard Class,Customer 13,Home Office,Ohio,United States,Furniture,Bookcases,Wooden Shelf,1192.8,6,-27.4
+343,CA-100342,2019-09-07,2019-09-10,Standard Class,Customer 221,Home Office,Washington,United States,Office Supplies,Storage,Plastic Crate,1206.21,8,132.3
+344,CA-100343,2019-09-08,2019-09-11,Second Class,Customer 275,Consumer,California,United States,Technology,Phones,Smartphone X,962.51,5,-34.85
+345,CA-100344,2019-09-09,2019-09-13,Same Day,Customer 160,Corporate,Illinois,United States,Office Supplies,Storage,Plastic Crate,1081.09,4,231.15
+346,CA-100345,2019-09-10,2019-09-16,First Class,Customer 260,Consumer,New York,United States,Office Supplies,Art,Sketch Pad,1234.69,8,80.49
+347,CA-100346,2019-09-10,2019-09-12,First Class,Customer 75,Consumer,Florida,United States,Technology,Accessories,USB Cable,747.56,2,10.22
+348,CA-100347,2019-09-11,2019-09-17,Second Class,Customer 343,Corporate,Georgia,United States,Furniture,Bookcases,Steel Bookcase,5.2,2,74.28
+349,CA-100348,2019-09-12,2019-09-15,Second Class,Customer 411,Corporate,Florida,United States,Furniture,Tables,Wood Table,1410.97,9,112.11
+350,CA-100349,2019-09-13,2019-09-17,First Class,Customer 421,Consumer,Texas,United States,Office Supplies,Storage,Plastic Crate,653.56,1,119.79
+351,CA-100350,2019-09-13,2019-09-15,First Class,Customer 23,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,584.53,9,266.74
+352,CA-100351,2019-09-14,2019-09-15,Standard Class,Customer 201,Consumer,Florida,United States,Technology,Phones,Smartphone X,1449.24,1,254.25
+353,CA-100352,2019-09-15,2019-09-19,Same Day,Customer 41,Home Office,Ohio,United States,Technology,Machines,Fax Machine,1499.2,1,112.02
+354,CA-100353,2019-09-15,2019-09-16,Second Class,Customer 210,Consumer,Washington,United States,Office Supplies,Art,Sketch Pad,1157.32,9,-26.44
+355,CA-100354,2019-09-16,2019-09-22,Second Class,Customer 100,Consumer,Ohio,United States,Technology,Accessories,USB Cable,559.89,6,162.53
+356,CA-100355,2019-09-17,2019-09-19,First Class,Customer 28,Corporate,Florida,United States,Furniture,Chairs,Leather Chair,595.13,8,243.24
+357,CA-100356,2019-09-18,2019-09-21,Second Class,Customer 313,Consumer,Illinois,United States,Furniture,Tables,Meeting Table,870.87,5,79.33
+358,CA-100357,2019-09-18,2019-09-23,Second Class,Customer 102,Corporate,Illinois,United States,Office Supplies,Binders,3-Ring Binder,405.05,5,259.62
+359,CA-100358,2019-09-19,2019-09-20,Same Day,Customer 182,Consumer,New York,United States,Furniture,Tables,Meeting Table,51.98,3,131.93
+360,CA-100359,2019-09-20,2019-09-24,Same Day,Customer 175,Consumer,Georgia,United States,Furniture,Tables,Meeting Table,599.48,1,90.34
+361,CA-100360,2019-09-21,2019-09-27,First Class,Customer 480,Consumer,California,United States,Office Supplies,Art,Marker Set,865.16,9,4.09
+362,CA-100361,2019-09-21,2019-09-24,Second Class,Customer 484,Consumer,Ohio,United States,Furniture,Bookcases,Wooden Shelf,338.78,9,117.28
+363,CA-100362,2019-09-22,2019-09-23,Same Day,Customer 456,Consumer,Illinois,United States,Technology,Machines,Printer A4,822.71,8,302.44
+364,CA-100363,2019-09-23,2019-09-28,First Class,Customer 124,Home Office,Florida,United States,Technology,Machines,Printer A4,346.21,2,221.48
+365,CA-100364,2019-09-23,2019-09-27,Standard Class,Customer 331,Home Office,Georgia,United States,Office Supplies,Art,Sketch Pad,1485.36,7,303.34
+366,CA-100365,2019-09-24,2019-09-26,Second Class,Customer 394,Home Office,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,341.94,7,13.36
+367,CA-100366,2019-09-25,2019-09-29,First Class,Customer 491,Consumer,California,United States,Technology,Machines,Printer A4,1217.63,8,357.89
+368,CA-100367,2019-09-26,2019-09-27,Standard Class,Customer 242,Corporate,California,United States,Technology,Accessories,USB Cable,1088.85,9,350.56
+369,CA-100368,2019-09-26,2019-09-28,Standard Class,Customer 411,Corporate,Ohio,United States,Office Supplies,Paper,Premium Paper,948.23,8,10.42
+370,CA-100369,2019-09-27,2019-10-03,Standard Class,Customer 210,Corporate,Texas,United States,Furniture,Tables,Wood Table,1443.65,6,73.62
+371,CA-100370,2019-09-28,2019-10-02,Second Class,Customer 235,Consumer,California,United States,Office Supplies,Paper,Copy Paper 500pk,70.63,6,150.49
+372,CA-100371,2019-09-29,2019-10-03,First Class,Customer 252,Home Office,Texas,United States,Technology,Phones,Basic Phone,1281.41,6,-1.0
+373,CA-100372,2019-09-29,2019-10-05,Standard Class,Customer 466,Corporate,Illinois,United States,Office Supplies,Paper,Premium Paper,393.01,9,363.72
+374,CA-100373,2019-09-30,2019-10-05,Same Day,Customer 450,Corporate,Ohio,United States,Technology,Phones,Smartphone X,535.79,1,382.06
+375,CA-100374,2019-10-01,2019-10-02,First Class,Customer 39,Consumer,New York,United States,Furniture,Tables,Meeting Table,1160.77,4,61.3
+376,CA-100375,2019-10-02,2019-10-06,Second Class,Customer 476,Corporate,Ohio,United States,Office Supplies,Binders,3-Ring Binder,750.85,9,325.93
+377,CA-100376,2019-10-02,2019-10-05,Standard Class,Customer 101,Home Office,California,United States,Technology,Phones,Basic Phone,1213.08,8,331.62
+378,CA-100377,2019-10-03,2019-10-06,Standard Class,Customer 499,Consumer,Georgia,United States,Furniture,Bookcases,Wooden Shelf,995.34,4,80.0
+379,CA-100378,2019-10-04,2019-10-10,First Class,Customer 99,Consumer,Ohio,United States,Furniture,Chairs,Recliner,560.73,4,-9.18
+380,CA-100379,2019-10-04,2019-10-09,First Class,Customer 82,Consumer,Texas,United States,Technology,Accessories,USB Cable,934.95,4,123.85
+381,CA-100380,2019-10-05,2019-10-08,First Class,Customer 41,Consumer,Washington,United States,Furniture,Tables,Meeting Table,1377.77,4,-37.62
+382,CA-100381,2019-10-06,2019-10-11,Same Day,Customer 197,Home Office,Georgia,United States,Office Supplies,Paper,Copy Paper 500pk,226.53,8,77.12
+383,CA-100382,2019-10-07,2019-10-11,First Class,Customer 303,Home Office,Ohio,United States,Technology,Phones,Smartphone X,492.88,3,77.12
+384,CA-100383,2019-10-07,2019-10-11,First Class,Customer 242,Consumer,Washington,United States,Office Supplies,Art,Marker Set,632.07,4,320.42
+385,CA-100384,2019-10-08,2019-10-10,First Class,Customer 483,Consumer,California,United States,Furniture,Bookcases,Wooden Shelf,1283.27,9,113.96
+386,CA-100385,2019-10-09,2019-10-11,Same Day,Customer 323,Corporate,California,United States,Technology,Machines,Fax Machine,1240.99,4,262.13
+387,CA-100386,2019-10-10,2019-10-16,Second Class,Customer 318,Consumer,California,United States,Furniture,Bookcases,Steel Bookcase,427.3,7,368.95
+388,CA-100387,2019-10-10,2019-10-16,Second Class,Customer 317,Home Office,Georgia,United States,Furniture,Chairs,Leather Chair,546.45,9,387.89
+389,CA-100388,2019-10-11,2019-10-15,First Class,Customer 169,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,290.72,6,279.28
+390,CA-100389,2019-10-12,2019-10-15,First Class,Customer 206,Consumer,Illinois,United States,Technology,Accessories,USB Cable,1344.58,5,270.68
+391,CA-100390,2019-10-12,2019-10-18,Second Class,Customer 456,Consumer,Georgia,United States,Technology,Machines,Fax Machine,611.6,8,293.12
+392,CA-100391,2019-10-13,2019-10-14,Second Class,Customer 139,Corporate,Illinois,United States,Technology,Machines,Printer A4,1131.98,2,301.28
+393,CA-100392,2019-10-14,2019-10-15,Second Class,Customer 191,Consumer,New York,United States,Furniture,Chairs,Recliner,1073.06,5,202.04
+394,CA-100393,2019-10-15,2019-10-18,Standard Class,Customer 1,Home Office,Ohio,United States,Furniture,Chairs,Recliner,1242.12,8,31.09
+395,CA-100394,2019-10-15,2019-10-16,Second Class,Customer 73,Consumer,Illinois,United States,Office Supplies,Storage,Plastic Crate,1293.23,1,-36.11
+396,CA-100395,2019-10-16,2019-10-20,Same Day,Customer 175,Consumer,Ohio,United States,Office Supplies,Art,Sketch Pad,240.2,1,265.53
+397,CA-100396,2019-10-17,2019-10-21,Standard Class,Customer 369,Home Office,New York,United States,Furniture,Chairs,Recliner,726.34,4,303.79
+398,CA-100397,2019-10-18,2019-10-22,Same Day,Customer 315,Consumer,New York,United States,Technology,Accessories,USB Cable,925.79,2,146.95
+399,CA-100398,2019-10-18,2019-10-23,First Class,Customer 336,Corporate,Georgia,United States,Office Supplies,Paper,Copy Paper 500pk,1450.72,3,143.32
+400,CA-100399,2019-10-19,2019-10-23,Same Day,Customer 151,Corporate,Georgia,United States,Furniture,Tables,Wood Table,1428.94,9,20.77
+401,CA-100400,2019-10-20,2019-10-23,Standard Class,Customer 272,Home Office,New York,United States,Office Supplies,Storage,Plastic Crate,1196.04,7,90.79
+402,CA-100401,2019-10-21,2019-10-27,Second Class,Customer 331,Consumer,New York,United States,Technology,Accessories,USB Cable,1012.66,1,196.99
+403,CA-100402,2019-10-21,2019-10-24,Second Class,Customer 318,Corporate,Georgia,United States,Furniture,Tables,Wood Table,648.66,5,-19.24
+404,CA-100403,2019-10-22,2019-10-26,Second Class,Customer 141,Corporate,Ohio,United States,Furniture,Bookcases,Wooden Shelf,502.02,2,42.43
+405,CA-100404,2019-10-23,2019-10-27,Second Class,Customer 280,Corporate,Ohio,United States,Technology,Machines,Fax Machine,1172.59,6,220.5
+406,CA-100405,2019-10-23,2019-10-25,Second Class,Customer 412,Corporate,California,United States,Office Supplies,Paper,Copy Paper 500pk,22.16,1,-3.6
+407,CA-100406,2019-10-24,2019-10-28,First Class,Customer 387,Corporate,Texas,United States,Furniture,Tables,Meeting Table,875.36,1,105.94
+408,CA-100407,2019-10-25,2019-10-31,Standard Class,Customer 427,Home Office,Ohio,United States,Furniture,Bookcases,Wooden Shelf,947.9,8,245.54
+409,CA-100408,2019-10-26,2019-10-30,First Class,Customer 84,Home Office,Ohio,United States,Technology,Phones,Smartphone X,1427.38,9,-8.57
+410,CA-100409,2019-10-26,2019-10-29,Standard Class,Customer 73,Consumer,Georgia,United States,Office Supplies,Binders,3-Ring Binder,27.59,3,117.97
+411,CA-100410,2019-10-27,2019-10-28,First Class,Customer 154,Consumer,Texas,United States,Office Supplies,Paper,Copy Paper 500pk,410.29,2,339.74
+412,CA-100411,2019-10-28,2019-11-03,Same Day,Customer 98,Corporate,California,United States,Furniture,Bookcases,Steel Bookcase,1106.12,5,41.18
+413,CA-100412,2019-10-29,2019-11-02,First Class,Customer 385,Corporate,Florida,United States,Furniture,Chairs,Ergonomic Chair,581.49,7,63.9
+414,CA-100413,2019-10-29,2019-10-30,Standard Class,Customer 370,Home Office,Illinois,United States,Furniture,Chairs,Leather Chair,286.87,6,389.65
+415,CA-100414,2019-10-30,2019-11-03,Second Class,Customer 379,Consumer,New York,United States,Office Supplies,Storage,Filing Box,1123.83,9,145.31
+416,CA-100415,2019-10-31,2019-11-02,Same Day,Customer 493,Home Office,California,United States,Office Supplies,Storage,Filing Box,347.61,9,251.8
+417,CA-100416,2019-10-31,2019-11-05,First Class,Customer 432,Corporate,Georgia,United States,Furniture,Bookcases,Steel Bookcase,1109.39,1,46.48
+418,CA-100417,2019-11-01,2019-11-03,Standard Class,Customer 304,Home Office,Texas,United States,Technology,Phones,Basic Phone,1100.44,1,252.79
+419,CA-100418,2019-11-02,2019-11-04,Standard Class,Customer 321,Home Office,Georgia,United States,Office Supplies,Binders,3-Ring Binder,1235.36,8,40.13
+420,CA-100419,2019-11-03,2019-11-09,First Class,Customer 345,Home Office,California,United States,Technology,Accessories,USB Cable,107.35,1,364.34
+421,CA-100420,2019-11-03,2019-11-05,Second Class,Customer 58,Home Office,New York,United States,Furniture,Tables,Wood Table,1001.36,8,304.32
+422,CA-100421,2019-11-04,2019-11-06,Standard Class,Customer 63,Corporate,Georgia,United States,Office Supplies,Binders,Heavy Duty Binder,666.61,5,302.79
+423,CA-100422,2019-11-05,2019-11-10,First Class,Customer 310,Home Office,California,United States,Technology,Accessories,Bluetooth Headset,305.64,6,176.18
+424,CA-100423,2019-11-06,2019-11-12,Second Class,Customer 496,Consumer,Washington,United States,Technology,Machines,Fax Machine,22.18,9,67.11
+425,CA-100424,2019-11-06,2019-11-10,First Class,Customer 291,Consumer,California,United States,Furniture,Tables,Meeting Table,998.01,7,274.25
+426,CA-100425,2019-11-07,2019-11-12,First Class,Customer 302,Home Office,Georgia,United States,Technology,Accessories,Bluetooth Headset,386.05,4,342.69
+427,CA-100426,2019-11-08,2019-11-09,Second Class,Customer 317,Consumer,Illinois,United States,Furniture,Tables,Meeting Table,563.41,7,54.3
+428,CA-100427,2019-11-09,2019-11-11,First Class,Customer 465,Home Office,Georgia,United States,Technology,Phones,Smartphone X,526.59,9,336.47
+429,CA-100428,2019-11-09,2019-11-14,First Class,Customer 141,Corporate,Florida,United States,Technology,Accessories,Bluetooth Headset,24.81,9,22.16
+430,CA-100429,2019-11-10,2019-11-15,Standard Class,Customer 108,Corporate,Illinois,United States,Technology,Machines,Printer A4,252.1,8,338.34
+431,CA-100430,2019-11-11,2019-11-13,First Class,Customer 115,Corporate,California,United States,Office Supplies,Binders,3-Ring Binder,521.12,3,58.69
+432,CA-100431,2019-11-11,2019-11-14,Standard Class,Customer 399,Corporate,Florida,United States,Office Supplies,Art,Marker Set,371.8,7,59.68
+433,CA-100432,2019-11-12,2019-11-14,Same Day,Customer 175,Corporate,California,United States,Technology,Phones,Smartphone X,626.58,1,193.41
+434,CA-100433,2019-11-13,2019-11-18,Same Day,Customer 239,Consumer,Georgia,United States,Furniture,Tables,Meeting Table,620.88,6,208.93
+435,CA-100434,2019-11-14,2019-11-19,Second Class,Customer 282,Consumer,New York,United States,Furniture,Chairs,Ergonomic Chair,509.12,8,261.43
+436,CA-100435,2019-11-14,2019-11-15,First Class,Customer 25,Home Office,Washington,United States,Technology,Accessories,Bluetooth Headset,1427.41,1,-41.84
+437,CA-100436,2019-11-15,2019-11-16,Same Day,Customer 312,Consumer,Washington,United States,Technology,Machines,Printer A4,944.5,9,279.09
+438,CA-100437,2019-11-16,2019-11-22,Second Class,Customer 339,Home Office,Texas,United States,Furniture,Tables,Meeting Table,309.14,3,78.48
+439,CA-100438,2019-11-17,2019-11-18,Same Day,Customer 146,Home Office,Georgia,United States,Furniture,Chairs,Recliner,702.13,5,134.38
+440,CA-100439,2019-11-17,2019-11-21,Same Day,Customer 313,Consumer,Washington,United States,Office Supplies,Art,Sketch Pad,1316.64,9,284.39
+441,CA-100440,2019-11-18,2019-11-21,Standard Class,Customer 221,Home Office,New York,United States,Office Supplies,Binders,3-Ring Binder,1206.7,4,398.73
+442,CA-100441,2019-11-19,2019-11-22,Same Day,Customer 372,Home Office,Texas,United States,Technology,Accessories,USB Cable,561.94,7,116.31
+443,CA-100442,2019-11-19,2019-11-20,Second Class,Customer 348,Home Office,Florida,United States,Technology,Machines,Fax Machine,17.5,2,247.76
+444,CA-100443,2019-11-20,2019-11-21,Standard Class,Customer 314,Consumer,Georgia,United States,Office Supplies,Paper,Premium Paper,824.89,9,211.46
+445,CA-100444,2019-11-21,2019-11-26,First Class,Customer 192,Consumer,New York,United States,Furniture,Tables,Wood Table,1017.82,4,13.15
+446,CA-100445,2019-11-22,2019-11-25,Second Class,Customer 64,Corporate,Florida,United States,Technology,Phones,Smartphone X,1336.16,1,66.2
+447,CA-100446,2019-11-22,2019-11-25,Second Class,Customer 40,Consumer,New York,United States,Office Supplies,Paper,Copy Paper 500pk,950.43,6,123.8
+448,CA-100447,2019-11-23,2019-11-25,Same Day,Customer 371,Corporate,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,1362.22,1,213.1
+449,CA-100448,2019-11-24,2019-11-27,Standard Class,Customer 451,Corporate,Washington,United States,Office Supplies,Binders,Heavy Duty Binder,649.47,6,189.96
+450,CA-100449,2019-11-25,2019-11-30,First Class,Customer 356,Home Office,Illinois,United States,Furniture,Tables,Wood Table,1239.75,5,262.59
+451,CA-100450,2019-11-25,2019-12-01,Same Day,Customer 340,Corporate,Washington,United States,Office Supplies,Storage,Plastic Crate,1223.33,4,157.69
+452,CA-100451,2019-11-26,2019-11-29,First Class,Customer 5,Corporate,Texas,United States,Furniture,Chairs,Ergonomic Chair,393.07,6,136.86
+453,CA-100452,2019-11-27,2019-12-02,First Class,Customer 104,Consumer,Illinois,United States,Office Supplies,Paper,Premium Paper,305.59,8,96.38
+454,CA-100453,2019-11-28,2019-12-04,Same Day,Customer 27,Home Office,Washington,United States,Office Supplies,Binders,Heavy Duty Binder,377.27,6,268.08
+455,CA-100454,2019-11-28,2019-12-01,First Class,Customer 143,Consumer,Washington,United States,Technology,Machines,Fax Machine,1013.02,3,398.93
+456,CA-100455,2019-11-29,2019-12-02,Standard Class,Customer 304,Consumer,New York,United States,Furniture,Bookcases,Wooden Shelf,1338.11,5,302.68
+457,CA-100456,2019-11-30,2019-12-04,Same Day,Customer 183,Home Office,Georgia,United States,Office Supplies,Binders,3-Ring Binder,1147.71,2,267.77
+458,CA-100457,2019-11-30,2019-12-02,First Class,Customer 25,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,1407.93,5,338.99
+459,CA-100458,2019-12-01,2019-12-04,First Class,Customer 408,Home Office,Illinois,United States,Technology,Machines,Printer A4,1015.81,9,52.99
+460,CA-100459,2019-12-02,2019-12-06,Standard Class,Customer 388,Corporate,California,United States,Office Supplies,Storage,Filing Box,793.88,5,398.03
+461,CA-100460,2019-12-03,2019-12-09,Standard Class,Customer 376,Home Office,New York,United States,Office Supplies,Art,Sketch Pad,891.77,2,113.09
+462,CA-100461,2019-12-03,2019-12-05,Standard Class,Customer 339,Consumer,Georgia,United States,Furniture,Chairs,Recliner,1037.87,9,241.89
+463,CA-100462,2019-12-04,2019-12-05,Second Class,Customer 430,Corporate,Texas,United States,Technology,Phones,Smartphone X,310.23,6,154.83
+464,CA-100463,2019-12-05,2019-12-11,Standard Class,Customer 131,Corporate,Illinois,United States,Office Supplies,Art,Marker Set,916.5,8,311.26
+465,CA-100464,2019-12-06,2019-12-12,Standard Class,Customer 75,Home Office,Illinois,United States,Furniture,Chairs,Leather Chair,861.05,6,239.16
+466,CA-100465,2019-12-06,2019-12-12,Standard Class,Customer 235,Home Office,Georgia,United States,Furniture,Tables,Meeting Table,1373.93,4,346.44
+467,CA-100466,2019-12-07,2019-12-08,First Class,Customer 179,Consumer,Texas,United States,Furniture,Bookcases,Steel Bookcase,1026.76,5,310.03
+468,CA-100467,2019-12-08,2019-12-13,Standard Class,Customer 366,Home Office,Washington,United States,Furniture,Bookcases,Steel Bookcase,1460.21,8,373.35
+469,CA-100468,2019-12-08,2019-12-10,Standard Class,Customer 71,Corporate,Texas,United States,Technology,Phones,Smartphone X,1279.56,3,198.34
+470,CA-100469,2019-12-09,2019-12-13,First Class,Customer 293,Corporate,California,United States,Technology,Accessories,USB Cable,1413.86,4,147.31
+471,CA-100470,2019-12-10,2019-12-14,Second Class,Customer 420,Consumer,Washington,United States,Technology,Machines,Fax Machine,947.72,8,8.36
+472,CA-100471,2019-12-11,2019-12-17,Standard Class,Customer 31,Home Office,New York,United States,Furniture,Tables,Meeting Table,1347.87,2,104.19
+473,CA-100472,2019-12-11,2019-12-17,Same Day,Customer 355,Corporate,Ohio,United States,Office Supplies,Art,Sketch Pad,210.04,6,301.25
+474,CA-100473,2019-12-12,2019-12-17,Same Day,Customer 226,Consumer,Illinois,United States,Furniture,Chairs,Recliner,1476.43,9,271.83
+475,CA-100474,2019-12-13,2019-12-15,First Class,Customer 463,Home Office,Ohio,United States,Furniture,Chairs,Leather Chair,1002.48,8,248.89
+476,CA-100475,2019-12-14,2019-12-17,Second Class,Customer 82,Consumer,Georgia,United States,Technology,Phones,Smartphone X,1148.91,8,117.16
+477,CA-100476,2019-12-14,2019-12-15,First Class,Customer 48,Corporate,Georgia,United States,Furniture,Bookcases,Wooden Shelf,727.36,3,246.14
+478,CA-100477,2019-12-15,2019-12-16,Second Class,Customer 229,Corporate,New York,United States,Technology,Machines,Fax Machine,627.14,8,38.39
+479,CA-100478,2019-12-16,2019-12-17,Second Class,Customer 160,Home Office,Illinois,United States,Furniture,Chairs,Leather Chair,1305.06,6,53.42
+480,CA-100479,2019-12-17,2019-12-22,Standard Class,Customer 226,Corporate,Georgia,United States,Technology,Accessories,USB Cable,281.98,3,48.42
+481,CA-100480,2019-12-17,2019-12-20,Standard Class,Customer 387,Home Office,Florida,United States,Furniture,Tables,Meeting Table,840.36,9,303.54
+482,CA-100481,2019-12-18,2019-12-19,First Class,Customer 425,Home Office,Illinois,United States,Furniture,Bookcases,Steel Bookcase,861.97,5,28.81
+483,CA-100482,2019-12-19,2019-12-24,First Class,Customer 426,Corporate,California,United States,Furniture,Tables,Meeting Table,378.26,6,288.25
+484,CA-100483,2019-12-19,2019-12-20,Same Day,Customer 58,Corporate,New York,United States,Furniture,Chairs,Leather Chair,401.73,1,108.05
+485,CA-100484,2019-12-20,2019-12-24,Second Class,Customer 189,Home Office,Texas,United States,Furniture,Bookcases,Wooden Shelf,916.86,7,-47.1
+486,CA-100485,2019-12-21,2019-12-23,Second Class,Customer 238,Corporate,Texas,United States,Office Supplies,Binders,3-Ring Binder,897.38,7,370.83
+487,CA-100486,2019-12-22,2019-12-25,Same Day,Customer 143,Consumer,Florida,United States,Furniture,Bookcases,Steel Bookcase,1145.53,7,240.97
+488,CA-100487,2019-12-22,2019-12-23,Same Day,Customer 137,Corporate,Ohio,United States,Office Supplies,Art,Marker Set,189.48,4,75.31
+489,CA-100488,2019-12-23,2019-12-27,Second Class,Customer 237,Corporate,California,United States,Furniture,Bookcases,Steel Bookcase,676.31,9,101.2
+490,CA-100489,2019-12-24,2019-12-27,First Class,Customer 103,Home Office,Ohio,United States,Furniture,Bookcases,Wooden Shelf,1044.96,8,39.93
+491,CA-100490,2019-12-25,2019-12-31,Standard Class,Customer 434,Corporate,Washington,United States,Furniture,Chairs,Leather Chair,1017.7,5,325.78
+492,CA-100491,2019-12-25,2019-12-28,Same Day,Customer 305,Consumer,New York,United States,Furniture,Bookcases,Wooden Shelf,135.89,1,55.49
+493,CA-100492,2019-12-26,2020-01-01,Same Day,Customer 450,Corporate,Ohio,United States,Office Supplies,Storage,Filing Box,1400.14,1,244.02
+494,CA-100493,2019-12-27,2019-12-29,Second Class,Customer 308,Corporate,Georgia,United States,Furniture,Bookcases,Wooden Shelf,1109.91,1,76.73
+495,CA-100494,2019-12-27,2019-12-30,Standard Class,Customer 360,Home Office,Florida,United States,Furniture,Chairs,Recliner,656.29,3,90.35
+496,CA-100495,2019-12-28,2019-12-30,Same Day,Customer 422,Home Office,California,United States,Furniture,Tables,Meeting Table,1487.59,1,370.97
+497,CA-100496,2019-12-29,2020-01-01,Standard Class,Customer 408,Corporate,Illinois,United States,Technology,Machines,Fax Machine,515.43,9,360.95
+498,CA-100497,2019-12-30,2020-01-02,Same Day,Customer 5,Home Office,Texas,United States,Office Supplies,Paper,Premium Paper,973.04,8,210.05
+499,CA-100498,2019-12-30,2020-01-01,First Class,Customer 162,Home Office,Ohio,United States,Technology,Phones,Smartphone X,696.27,9,248.59
+500,CA-100499,2019-12-31,2020-01-01,Standard Class,Customer 89,Corporate,Illinois,United States,Office Supplies,Art,Sketch Pad,1364.22,7,84.49
+501,CA-100500,2020-01-01,2020-01-06,Standard Class,Customer 481,Corporate,Washington,United States,Technology,Accessories,Bluetooth Headset,647.79,1,320.12
+502,CA-100501,2020-01-02,2020-01-03,Standard Class,Customer 389,Corporate,California,United States,Technology,Accessories,USB Cable,209.95,9,23.98
+503,CA-100502,2020-01-02,2020-01-05,Standard Class,Customer 360,Home Office,Georgia,United States,Technology,Machines,Printer A4,989.7,2,-2.37
+504,CA-100503,2020-01-03,2020-01-06,Second Class,Customer 192,Consumer,Texas,United States,Technology,Accessories,USB Cable,493.56,1,-12.77
+505,CA-100504,2020-01-04,2020-01-05,First Class,Customer 240,Corporate,California,United States,Furniture,Chairs,Recliner,545.5,6,46.61
+506,CA-100505,2020-01-05,2020-01-08,Same Day,Customer 447,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,800.78,7,27.64
+507,CA-100506,2020-01-05,2020-01-10,Same Day,Customer 495,Corporate,Ohio,United States,Office Supplies,Art,Sketch Pad,1191.39,7,386.38
+508,CA-100507,2020-01-06,2020-01-07,Second Class,Customer 249,Home Office,Texas,United States,Technology,Phones,Basic Phone,787.76,6,51.93
+509,CA-100508,2020-01-07,2020-01-12,Same Day,Customer 8,Corporate,Ohio,United States,Office Supplies,Binders,3-Ring Binder,1119.04,6,164.81
+510,CA-100509,2020-01-07,2020-01-13,Second Class,Customer 262,Home Office,Illinois,United States,Furniture,Chairs,Leather Chair,317.54,1,325.57
+511,CA-100510,2020-01-08,2020-01-13,Second Class,Customer 415,Consumer,Georgia,United States,Office Supplies,Storage,Filing Box,1213.57,6,292.85
+512,CA-100511,2020-01-09,2020-01-11,Standard Class,Customer 303,Consumer,Texas,United States,Technology,Accessories,Bluetooth Headset,1400.96,1,139.34
+513,CA-100512,2020-01-10,2020-01-11,Standard Class,Customer 462,Consumer,Ohio,United States,Office Supplies,Binders,3-Ring Binder,986.33,2,99.45
+514,CA-100513,2020-01-10,2020-01-13,Same Day,Customer 100,Home Office,Georgia,United States,Technology,Machines,Printer A4,1161.49,3,-15.44
+515,CA-100514,2020-01-11,2020-01-13,Second Class,Customer 355,Consumer,Illinois,United States,Office Supplies,Art,Sketch Pad,1222.93,1,354.67
+516,CA-100515,2020-01-12,2020-01-16,Same Day,Customer 190,Consumer,Texas,United States,Office Supplies,Art,Sketch Pad,420.76,4,200.35
+517,CA-100516,2020-01-13,2020-01-16,First Class,Customer 201,Home Office,Washington,United States,Furniture,Tables,Wood Table,148.11,8,176.09
+518,CA-100517,2020-01-13,2020-01-18,Second Class,Customer 464,Home Office,Illinois,United States,Office Supplies,Art,Marker Set,1401.78,3,120.83
+519,CA-100518,2020-01-14,2020-01-18,Standard Class,Customer 171,Corporate,Washington,United States,Office Supplies,Binders,Heavy Duty Binder,69.36,5,142.81
+520,CA-100519,2020-01-15,2020-01-21,Same Day,Customer 106,Corporate,Ohio,United States,Technology,Phones,Basic Phone,812.74,4,295.66
+521,CA-100520,2020-01-15,2020-01-18,First Class,Customer 323,Corporate,New York,United States,Office Supplies,Art,Marker Set,466.16,4,46.84
+522,CA-100521,2020-01-16,2020-01-19,Second Class,Customer 416,Corporate,Georgia,United States,Technology,Phones,Basic Phone,1448.79,4,55.25
+523,CA-100522,2020-01-17,2020-01-20,Second Class,Customer 251,Corporate,New York,United States,Office Supplies,Storage,Filing Box,202.94,6,302.48
+524,CA-100523,2020-01-18,2020-01-19,First Class,Customer 202,Home Office,Washington,United States,Furniture,Bookcases,Wooden Shelf,1033.63,1,87.02
+525,CA-100524,2020-01-18,2020-01-22,Standard Class,Customer 237,Home Office,California,United States,Technology,Phones,Smartphone X,747.86,7,137.74
+526,CA-100525,2020-01-19,2020-01-20,Standard Class,Customer 355,Corporate,Texas,United States,Office Supplies,Binders,Heavy Duty Binder,130.77,7,312.23
+527,CA-100526,2020-01-20,2020-01-21,Same Day,Customer 382,Corporate,Florida,United States,Technology,Machines,Printer A4,1246.08,6,388.61
+528,CA-100527,2020-01-21,2020-01-24,Second Class,Customer 187,Corporate,Georgia,United States,Furniture,Tables,Meeting Table,80.68,1,-45.64
+529,CA-100528,2020-01-21,2020-01-23,Standard Class,Customer 315,Home Office,New York,United States,Office Supplies,Paper,Premium Paper,473.99,4,388.21
+530,CA-100529,2020-01-22,2020-01-26,Same Day,Customer 141,Corporate,New York,United States,Technology,Machines,Fax Machine,1356.84,7,197.44
+531,CA-100530,2020-01-23,2020-01-28,Standard Class,Customer 208,Corporate,Washington,United States,Furniture,Bookcases,Steel Bookcase,479.74,4,317.79
+532,CA-100531,2020-01-24,2020-01-28,Second Class,Customer 293,Consumer,New York,United States,Technology,Phones,Basic Phone,423.22,7,-26.92
+533,CA-100532,2020-01-24,2020-01-27,First Class,Customer 285,Consumer,Illinois,United States,Technology,Machines,Fax Machine,831.38,5,312.44
+534,CA-100533,2020-01-25,2020-01-29,Standard Class,Customer 45,Home Office,Ohio,United States,Technology,Accessories,USB Cable,192.72,2,-24.49
+535,CA-100534,2020-01-26,2020-01-30,First Class,Customer 420,Consumer,Ohio,United States,Office Supplies,Paper,Copy Paper 500pk,964.05,4,348.74
+536,CA-100535,2020-01-26,2020-01-30,Standard Class,Customer 338,Consumer,Florida,United States,Technology,Machines,Fax Machine,364.59,9,13.5
+537,CA-100536,2020-01-27,2020-01-29,Second Class,Customer 298,Consumer,Texas,United States,Technology,Accessories,Bluetooth Headset,543.91,4,71.79
+538,CA-100537,2020-01-28,2020-02-02,First Class,Customer 339,Home Office,Washington,United States,Technology,Machines,Fax Machine,1466.03,3,210.01
+539,CA-100538,2020-01-29,2020-01-30,Same Day,Customer 144,Corporate,Ohio,United States,Office Supplies,Storage,Filing Box,672.43,2,98.63
+540,CA-100539,2020-01-29,2020-01-31,First Class,Customer 306,Home Office,California,United States,Furniture,Bookcases,Steel Bookcase,422.01,7,-5.2
+541,CA-100540,2020-01-30,2020-02-01,Standard Class,Customer 280,Home Office,Texas,United States,Furniture,Bookcases,Wooden Shelf,296.54,5,294.41
+542,CA-100541,2020-01-31,2020-02-02,First Class,Customer 369,Corporate,Texas,United States,Technology,Accessories,Bluetooth Headset,1445.92,3,95.95
+543,CA-100542,2020-02-01,2020-02-02,Same Day,Customer 381,Corporate,Florida,United States,Furniture,Tables,Meeting Table,7.01,4,74.17
+544,CA-100543,2020-02-01,2020-02-06,Standard Class,Customer 208,Consumer,Illinois,United States,Office Supplies,Art,Marker Set,939.87,9,243.51
+545,CA-100544,2020-02-02,2020-02-03,Standard Class,Customer 12,Consumer,Florida,United States,Furniture,Tables,Wood Table,174.59,2,32.55
+546,CA-100545,2020-02-03,2020-02-07,Standard Class,Customer 321,Home Office,Florida,United States,Office Supplies,Paper,Premium Paper,126.99,2,328.91
+547,CA-100546,2020-02-03,2020-02-07,Second Class,Customer 156,Consumer,Ohio,United States,Office Supplies,Storage,Filing Box,997.42,2,-27.31
+548,CA-100547,2020-02-04,2020-02-06,Same Day,Customer 314,Corporate,Georgia,United States,Furniture,Tables,Meeting Table,139.37,2,7.37
+549,CA-100548,2020-02-05,2020-02-06,Second Class,Customer 164,Corporate,Illinois,United States,Office Supplies,Art,Marker Set,443.56,4,222.47
+550,CA-100549,2020-02-06,2020-02-09,Standard Class,Customer 231,Home Office,Illinois,United States,Technology,Machines,Fax Machine,1135.72,5,247.83
+551,CA-100550,2020-02-06,2020-02-12,Same Day,Customer 15,Consumer,California,United States,Office Supplies,Art,Sketch Pad,1354.54,7,200.46
+552,CA-100551,2020-02-07,2020-02-10,Standard Class,Customer 335,Home Office,California,United States,Office Supplies,Storage,Filing Box,976.43,4,240.21
+553,CA-100552,2020-02-08,2020-02-14,First Class,Customer 288,Consumer,New York,United States,Furniture,Bookcases,Steel Bookcase,538.11,3,16.7
+554,CA-100553,2020-02-09,2020-02-11,Second Class,Customer 325,Home Office,California,United States,Technology,Phones,Smartphone X,831.9,9,122.82
+555,CA-100554,2020-02-09,2020-02-12,Second Class,Customer 54,Corporate,Georgia,United States,Technology,Phones,Basic Phone,211.33,7,394.3
+556,CA-100555,2020-02-10,2020-02-11,Standard Class,Customer 413,Corporate,Georgia,United States,Technology,Accessories,Bluetooth Headset,1219.65,5,87.58
+557,CA-100556,2020-02-11,2020-02-15,Same Day,Customer 212,Consumer,Florida,United States,Furniture,Bookcases,Steel Bookcase,950.43,3,249.98
+558,CA-100557,2020-02-12,2020-02-17,First Class,Customer 141,Consumer,Florida,United States,Furniture,Bookcases,Wooden Shelf,641.78,3,278.61
+559,CA-100558,2020-02-12,2020-02-15,First Class,Customer 456,Corporate,Texas,United States,Furniture,Tables,Meeting Table,667.34,5,308.43
+560,CA-100559,2020-02-13,2020-02-16,Same Day,Customer 39,Home Office,Florida,United States,Technology,Accessories,Bluetooth Headset,880.42,9,-11.29
+561,CA-100560,2020-02-14,2020-02-17,Same Day,Customer 390,Corporate,Florida,United States,Technology,Machines,Printer A4,354.44,6,185.45
+562,CA-100561,2020-02-14,2020-02-17,Same Day,Customer 374,Home Office,Georgia,United States,Office Supplies,Paper,Premium Paper,235.11,3,314.47
+563,CA-100562,2020-02-15,2020-02-21,Standard Class,Customer 140,Home Office,New York,United States,Technology,Machines,Printer A4,701.94,9,265.19
+564,CA-100563,2020-02-16,2020-02-21,Standard Class,Customer 54,Consumer,Florida,United States,Furniture,Chairs,Leather Chair,1099.92,9,388.83
+565,CA-100564,2020-02-17,2020-02-20,Same Day,Customer 438,Consumer,Ohio,United States,Office Supplies,Art,Marker Set,1396.31,7,154.38
+566,CA-100565,2020-02-17,2020-02-23,Second Class,Customer 467,Consumer,Florida,United States,Furniture,Bookcases,Wooden Shelf,878.89,9,120.03
+567,CA-100566,2020-02-18,2020-02-24,Standard Class,Customer 93,Consumer,Ohio,United States,Office Supplies,Binders,3-Ring Binder,988.86,1,-2.15
+568,CA-100567,2020-02-19,2020-02-23,Standard Class,Customer 422,Home Office,California,United States,Office Supplies,Art,Marker Set,625.16,5,148.92
+569,CA-100568,2020-02-20,2020-02-22,Second Class,Customer 391,Consumer,Texas,United States,Office Supplies,Storage,Filing Box,207.36,1,18.14
+570,CA-100569,2020-02-20,2020-02-24,Second Class,Customer 132,Home Office,Illinois,United States,Office Supplies,Storage,Filing Box,449.56,5,254.03
+571,CA-100570,2020-02-21,2020-02-24,Same Day,Customer 253,Home Office,Florida,United States,Office Supplies,Art,Marker Set,67.74,2,342.36
+572,CA-100571,2020-02-22,2020-02-26,Second Class,Customer 16,Home Office,Ohio,United States,Office Supplies,Art,Marker Set,1019.2,9,128.34
+573,CA-100572,2020-02-22,2020-02-28,Standard Class,Customer 432,Home Office,California,United States,Technology,Machines,Printer A4,895.54,1,185.65
+574,CA-100573,2020-02-23,2020-02-28,First Class,Customer 455,Consumer,California,United States,Office Supplies,Binders,Heavy Duty Binder,717.87,4,302.56
+575,CA-100574,2020-02-24,2020-03-01,First Class,Customer 101,Corporate,Ohio,United States,Technology,Accessories,USB Cable,1456.56,6,274.93
+576,CA-100575,2020-02-25,2020-02-29,Standard Class,Customer 350,Home Office,Ohio,United States,Office Supplies,Paper,Premium Paper,1010.01,1,17.11
+577,CA-100576,2020-02-25,2020-03-01,First Class,Customer 258,Home Office,Washington,United States,Furniture,Tables,Wood Table,24.3,1,205.1
+578,CA-100577,2020-02-26,2020-03-02,Standard Class,Customer 417,Home Office,Ohio,United States,Office Supplies,Binders,3-Ring Binder,287.98,2,122.45
+579,CA-100578,2020-02-27,2020-03-03,Same Day,Customer 22,Corporate,Florida,United States,Office Supplies,Storage,Filing Box,303.12,4,108.9
+580,CA-100579,2020-02-28,2020-03-02,Same Day,Customer 351,Corporate,Ohio,United States,Technology,Accessories,USB Cable,1177.69,9,-43.44
+581,CA-100580,2020-02-28,2020-03-04,Standard Class,Customer 53,Home Office,Texas,United States,Technology,Machines,Printer A4,859.55,6,-23.19
+582,CA-100581,2020-02-29,2020-03-04,Second Class,Customer 463,Home Office,Illinois,United States,Technology,Machines,Fax Machine,124.76,3,33.01
+583,CA-100582,2020-03-01,2020-03-03,Same Day,Customer 175,Home Office,Washington,United States,Technology,Accessories,Bluetooth Headset,1428.86,3,122.25
+584,CA-100583,2020-03-02,2020-03-06,Standard Class,Customer 333,Consumer,California,United States,Technology,Phones,Basic Phone,862.93,3,345.12
+585,CA-100584,2020-03-02,2020-03-03,Second Class,Customer 428,Consumer,Texas,United States,Technology,Machines,Printer A4,70.88,9,356.24
+586,CA-100585,2020-03-03,2020-03-04,Second Class,Customer 188,Corporate,Illinois,United States,Technology,Accessories,USB Cable,448.44,9,371.62
+587,CA-100586,2020-03-04,2020-03-07,Second Class,Customer 18,Corporate,Washington,United States,Office Supplies,Paper,Premium Paper,540.42,6,257.94
+588,CA-100587,2020-03-04,2020-03-07,Same Day,Customer 111,Consumer,Georgia,United States,Technology,Accessories,USB Cable,119.75,9,-25.06
+589,CA-100588,2020-03-05,2020-03-11,Same Day,Customer 280,Home Office,Illinois,United States,Furniture,Tables,Wood Table,152.14,3,385.51
+590,CA-100589,2020-03-06,2020-03-08,Standard Class,Customer 458,Home Office,Washington,United States,Furniture,Chairs,Ergonomic Chair,149.96,6,227.89
+591,CA-100590,2020-03-07,2020-03-10,First Class,Customer 35,Home Office,Washington,United States,Office Supplies,Storage,Plastic Crate,1173.54,2,232.49
+592,CA-100591,2020-03-07,2020-03-10,First Class,Customer 375,Corporate,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,1246.78,8,129.7
+593,CA-100592,2020-03-08,2020-03-11,Same Day,Customer 253,Corporate,California,United States,Office Supplies,Storage,Filing Box,1216.65,1,324.68
+594,CA-100593,2020-03-09,2020-03-15,Second Class,Customer 126,Home Office,Florida,United States,Furniture,Tables,Wood Table,214.28,3,156.84
+595,CA-100594,2020-03-10,2020-03-16,Same Day,Customer 236,Home Office,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,951.04,3,128.2
+596,CA-100595,2020-03-10,2020-03-16,First Class,Customer 115,Home Office,New York,United States,Office Supplies,Paper,Premium Paper,1361.03,9,134.09
+597,CA-100596,2020-03-11,2020-03-12,Second Class,Customer 313,Home Office,Ohio,United States,Technology,Machines,Fax Machine,539.93,2,209.02
+598,CA-100597,2020-03-12,2020-03-15,Standard Class,Customer 135,Corporate,Georgia,United States,Technology,Phones,Basic Phone,319.11,3,322.37
+599,CA-100598,2020-03-12,2020-03-14,Same Day,Customer 112,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,1043.95,9,308.31
+600,CA-100599,2020-03-13,2020-03-17,Second Class,Customer 450,Consumer,Texas,United States,Furniture,Bookcases,Wooden Shelf,395.69,5,-22.58
+601,CA-100600,2020-03-14,2020-03-17,Standard Class,Customer 322,Home Office,Ohio,United States,Office Supplies,Paper,Premium Paper,1362.48,6,-8.91
+602,CA-100601,2020-03-15,2020-03-19,Second Class,Customer 344,Consumer,New York,United States,Furniture,Bookcases,Steel Bookcase,141.68,2,271.49
+603,CA-100602,2020-03-15,2020-03-18,Standard Class,Customer 345,Corporate,Washington,United States,Office Supplies,Paper,Premium Paper,416.93,1,337.75
+604,CA-100603,2020-03-16,2020-03-17,Standard Class,Customer 403,Consumer,Texas,United States,Technology,Machines,Printer A4,919.41,6,360.87
+605,CA-100604,2020-03-17,2020-03-23,Same Day,Customer 361,Home Office,Ohio,United States,Technology,Accessories,USB Cable,656.81,6,215.34
+606,CA-100605,2020-03-18,2020-03-22,Second Class,Customer 329,Home Office,Ohio,United States,Technology,Accessories,USB Cable,779.53,4,210.54
+607,CA-100606,2020-03-18,2020-03-21,Second Class,Customer 308,Consumer,Ohio,United States,Technology,Phones,Smartphone X,1198.99,4,69.7
+608,CA-100607,2020-03-19,2020-03-21,Second Class,Customer 95,Consumer,Georgia,United States,Furniture,Bookcases,Wooden Shelf,1329.44,4,398.63
+609,CA-100608,2020-03-20,2020-03-25,Second Class,Customer 298,Consumer,Florida,United States,Technology,Machines,Fax Machine,90.39,5,-49.58
+610,CA-100609,2020-03-21,2020-03-23,Standard Class,Customer 312,Home Office,Ohio,United States,Furniture,Chairs,Leather Chair,1368.03,9,292.0
+611,CA-100610,2020-03-21,2020-03-22,First Class,Customer 434,Home Office,California,United States,Technology,Phones,Smartphone X,581.98,3,348.83
+612,CA-100611,2020-03-22,2020-03-28,First Class,Customer 186,Home Office,Texas,United States,Furniture,Tables,Wood Table,1095.32,7,234.41
+613,CA-100612,2020-03-23,2020-03-27,First Class,Customer 382,Home Office,Illinois,United States,Technology,Accessories,USB Cable,1119.1,3,129.23
+614,CA-100613,2020-03-23,2020-03-24,First Class,Customer 358,Home Office,Illinois,United States,Furniture,Bookcases,Steel Bookcase,488.98,3,330.76
+615,CA-100614,2020-03-24,2020-03-26,Same Day,Customer 80,Home Office,Texas,United States,Technology,Phones,Smartphone X,1355.36,6,-0.94
+616,CA-100615,2020-03-25,2020-03-31,Same Day,Customer 402,Home Office,Illinois,United States,Furniture,Bookcases,Steel Bookcase,1288.75,2,73.16
+617,CA-100616,2020-03-26,2020-03-29,Standard Class,Customer 482,Home Office,New York,United States,Furniture,Tables,Wood Table,85.39,8,54.08
+618,CA-100617,2020-03-26,2020-04-01,First Class,Customer 328,Home Office,Florida,United States,Office Supplies,Paper,Premium Paper,670.89,5,257.19
+619,CA-100618,2020-03-27,2020-04-02,Same Day,Customer 35,Home Office,New York,United States,Office Supplies,Storage,Plastic Crate,201.87,1,219.03
+620,CA-100619,2020-03-28,2020-04-03,First Class,Customer 172,Home Office,California,United States,Office Supplies,Paper,Premium Paper,1290.22,1,163.96
+621,CA-100620,2020-03-29,2020-04-03,Second Class,Customer 187,Home Office,California,United States,Technology,Machines,Fax Machine,825.62,2,130.81
+622,CA-100621,2020-03-29,2020-04-01,Same Day,Customer 270,Home Office,Georgia,United States,Technology,Phones,Basic Phone,1245.2,4,370.24
+623,CA-100622,2020-03-30,2020-04-01,Standard Class,Customer 206,Corporate,Ohio,United States,Furniture,Chairs,Recliner,217.28,8,12.66
+624,CA-100623,2020-03-31,2020-04-03,Standard Class,Customer 47,Consumer,California,United States,Technology,Accessories,Bluetooth Headset,1020.35,4,54.88
+625,CA-100624,2020-03-31,2020-04-01,Standard Class,Customer 446,Home Office,Florida,United States,Office Supplies,Art,Sketch Pad,592.72,4,194.92
+626,CA-100625,2020-04-01,2020-04-06,Second Class,Customer 38,Corporate,Georgia,United States,Office Supplies,Paper,Copy Paper 500pk,783.21,6,158.17
+627,CA-100626,2020-04-02,2020-04-07,Same Day,Customer 85,Consumer,Washington,United States,Technology,Accessories,USB Cable,114.68,9,217.91
+628,CA-100627,2020-04-03,2020-04-05,First Class,Customer 130,Consumer,Ohio,United States,Office Supplies,Storage,Plastic Crate,1231.28,1,11.81
+629,CA-100628,2020-04-03,2020-04-07,Same Day,Customer 16,Home Office,California,United States,Office Supplies,Binders,Heavy Duty Binder,470.8,9,145.87
+630,CA-100629,2020-04-04,2020-04-08,Standard Class,Customer 320,Corporate,Illinois,United States,Furniture,Chairs,Ergonomic Chair,1293.8,2,-49.9
+631,CA-100630,2020-04-05,2020-04-06,First Class,Customer 97,Consumer,Georgia,United States,Office Supplies,Storage,Plastic Crate,184.94,1,275.81
+632,CA-100631,2020-04-06,2020-04-07,First Class,Customer 228,Corporate,Illinois,United States,Furniture,Tables,Wood Table,565.36,1,273.42
+633,CA-100632,2020-04-06,2020-04-08,Standard Class,Customer 461,Consumer,Washington,United States,Office Supplies,Storage,Filing Box,288.86,8,231.1
+634,CA-100633,2020-04-07,2020-04-10,Standard Class,Customer 250,Corporate,Texas,United States,Technology,Machines,Printer A4,765.8,2,339.72
+635,CA-100634,2020-04-08,2020-04-14,Standard Class,Customer 193,Corporate,California,United States,Technology,Machines,Fax Machine,484.48,7,289.56
+636,CA-100635,2020-04-09,2020-04-13,Standard Class,Customer 435,Home Office,Illinois,United States,Office Supplies,Storage,Plastic Crate,1061.03,9,-46.86
+637,CA-100636,2020-04-09,2020-04-12,Standard Class,Customer 319,Consumer,Ohio,United States,Technology,Accessories,USB Cable,465.19,1,11.66
+638,CA-100637,2020-04-10,2020-04-13,Second Class,Customer 42,Corporate,California,United States,Technology,Accessories,USB Cable,660.78,4,313.54
+639,CA-100638,2020-04-11,2020-04-12,First Class,Customer 110,Corporate,New York,United States,Technology,Accessories,USB Cable,1064.8,1,91.58
+640,CA-100639,2020-04-11,2020-04-12,Same Day,Customer 341,Consumer,Illinois,United States,Technology,Machines,Printer A4,110.45,3,292.4
+641,CA-100640,2020-04-12,2020-04-16,First Class,Customer 61,Corporate,Georgia,United States,Furniture,Chairs,Recliner,717.41,5,336.84
+642,CA-100641,2020-04-13,2020-04-17,Second Class,Customer 327,Home Office,Texas,United States,Office Supplies,Art,Sketch Pad,1155.32,1,318.83
+643,CA-100642,2020-04-14,2020-04-16,Standard Class,Customer 434,Consumer,California,United States,Office Supplies,Paper,Premium Paper,1133.03,7,216.5
+644,CA-100643,2020-04-14,2020-04-19,Standard Class,Customer 198,Home Office,Texas,United States,Furniture,Tables,Meeting Table,1110.51,4,248.51
+645,CA-100644,2020-04-15,2020-04-18,Standard Class,Customer 97,Home Office,Florida,United States,Office Supplies,Paper,Copy Paper 500pk,64.52,7,67.41
+646,CA-100645,2020-04-16,2020-04-18,Second Class,Customer 336,Home Office,Illinois,United States,Furniture,Bookcases,Wooden Shelf,178.16,5,13.54
+647,CA-100646,2020-04-17,2020-04-19,Second Class,Customer 169,Consumer,Ohio,United States,Technology,Accessories,Bluetooth Headset,517.17,3,36.41
+648,CA-100647,2020-04-17,2020-04-18,Second Class,Customer 61,Corporate,Florida,United States,Technology,Machines,Fax Machine,940.02,2,365.83
+649,CA-100648,2020-04-18,2020-04-23,Standard Class,Customer 444,Consumer,California,United States,Office Supplies,Storage,Filing Box,227.02,2,259.96
+650,CA-100649,2020-04-19,2020-04-20,Same Day,Customer 15,Corporate,New York,United States,Office Supplies,Storage,Plastic Crate,988.36,3,239.26
+651,CA-100650,2020-04-19,2020-04-21,First Class,Customer 13,Home Office,California,United States,Furniture,Tables,Wood Table,1202.4,2,120.2
+652,CA-100651,2020-04-20,2020-04-21,Second Class,Customer 176,Home Office,Washington,United States,Technology,Accessories,USB Cable,1036.62,1,334.14
+653,CA-100652,2020-04-21,2020-04-26,Second Class,Customer 130,Consumer,Florida,United States,Office Supplies,Paper,Copy Paper 500pk,820.51,8,194.79
+654,CA-100653,2020-04-22,2020-04-28,Same Day,Customer 442,Home Office,Washington,United States,Office Supplies,Art,Marker Set,517.54,1,22.76
+655,CA-100654,2020-04-22,2020-04-26,Second Class,Customer 45,Corporate,California,United States,Furniture,Tables,Wood Table,427.14,1,37.96
+656,CA-100655,2020-04-23,2020-04-27,Same Day,Customer 376,Home Office,New York,United States,Furniture,Tables,Wood Table,176.78,4,378.43
+657,CA-100656,2020-04-24,2020-04-26,Same Day,Customer 26,Consumer,Texas,United States,Furniture,Chairs,Recliner,751.3,5,342.68
+658,CA-100657,2020-04-25,2020-04-26,Standard Class,Customer 275,Consumer,Florida,United States,Office Supplies,Binders,Heavy Duty Binder,938.24,5,35.65
+659,CA-100658,2020-04-25,2020-04-28,Same Day,Customer 308,Consumer,Illinois,United States,Furniture,Chairs,Recliner,1089.04,1,331.81
+660,CA-100659,2020-04-26,2020-05-02,Second Class,Customer 49,Consumer,Texas,United States,Technology,Accessories,USB Cable,819.17,8,330.27
+661,CA-100660,2020-04-27,2020-05-01,Same Day,Customer 71,Consumer,Illinois,United States,Office Supplies,Art,Sketch Pad,678.27,7,110.64
+662,CA-100661,2020-04-28,2020-05-03,Same Day,Customer 63,Home Office,Florida,United States,Technology,Accessories,USB Cable,896.67,1,286.87
+663,CA-100662,2020-04-28,2020-05-02,Second Class,Customer 269,Corporate,Georgia,United States,Furniture,Tables,Wood Table,921.66,1,354.08
+664,CA-100663,2020-04-29,2020-05-01,Second Class,Customer 87,Home Office,Washington,United States,Office Supplies,Binders,Heavy Duty Binder,189.56,4,-25.8
+665,CA-100664,2020-04-30,2020-05-03,Standard Class,Customer 387,Home Office,Florida,United States,Technology,Phones,Basic Phone,211.86,2,18.92
+666,CA-100665,2020-04-30,2020-05-05,Standard Class,Customer 134,Consumer,Georgia,United States,Office Supplies,Art,Sketch Pad,630.35,3,103.74
+667,CA-100666,2020-05-01,2020-05-04,Same Day,Customer 71,Home Office,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,1263.95,6,218.79
+668,CA-100667,2020-05-02,2020-05-05,First Class,Customer 192,Home Office,Texas,United States,Technology,Phones,Smartphone X,130.98,7,331.4
+669,CA-100668,2020-05-03,2020-05-04,Standard Class,Customer 405,Consumer,California,United States,Furniture,Bookcases,Steel Bookcase,805.34,3,38.42
+670,CA-100669,2020-05-03,2020-05-09,Standard Class,Customer 140,Corporate,Florida,United States,Technology,Accessories,USB Cable,1393.25,3,87.82
+671,CA-100670,2020-05-04,2020-05-10,First Class,Customer 371,Consumer,Florida,United States,Technology,Accessories,USB Cable,83.98,1,4.59
+672,CA-100671,2020-05-05,2020-05-09,Standard Class,Customer 197,Home Office,Texas,United States,Technology,Accessories,Bluetooth Headset,1062.6,5,227.74
+673,CA-100672,2020-05-06,2020-05-07,First Class,Customer 140,Consumer,Texas,United States,Furniture,Tables,Meeting Table,279.76,3,169.25
+674,CA-100673,2020-05-06,2020-05-10,Second Class,Customer 362,Consumer,Illinois,United States,Office Supplies,Storage,Filing Box,781.37,5,312.33
+675,CA-100674,2020-05-07,2020-05-11,Same Day,Customer 343,Home Office,California,United States,Office Supplies,Binders,3-Ring Binder,1208.65,2,-18.63
+676,CA-100675,2020-05-08,2020-05-14,Standard Class,Customer 390,Consumer,New York,United States,Furniture,Tables,Meeting Table,1255.44,6,101.35
+677,CA-100676,2020-05-08,2020-05-14,Second Class,Customer 57,Corporate,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,490.29,8,387.61
+678,CA-100677,2020-05-09,2020-05-13,Same Day,Customer 298,Home Office,Texas,United States,Furniture,Bookcases,Wooden Shelf,116.97,9,155.57
+679,CA-100678,2020-05-10,2020-05-12,Second Class,Customer 180,Corporate,Ohio,United States,Office Supplies,Paper,Premium Paper,570.1,9,3.64
+680,CA-100679,2020-05-11,2020-05-13,First Class,Customer 417,Consumer,Texas,United States,Furniture,Bookcases,Wooden Shelf,823.54,1,329.8
+681,CA-100680,2020-05-11,2020-05-16,Standard Class,Customer 172,Consumer,Texas,United States,Technology,Machines,Fax Machine,522.56,2,99.59
+682,CA-100681,2020-05-12,2020-05-17,Same Day,Customer 89,Corporate,New York,United States,Technology,Phones,Smartphone X,1303.49,4,182.48
+683,CA-100682,2020-05-13,2020-05-14,Same Day,Customer 280,Corporate,Washington,United States,Office Supplies,Paper,Premium Paper,725.62,7,69.34
+684,CA-100683,2020-05-14,2020-05-19,First Class,Customer 90,Home Office,Texas,United States,Furniture,Tables,Wood Table,823.25,6,62.38
+685,CA-100684,2020-05-14,2020-05-20,Same Day,Customer 258,Home Office,Washington,United States,Office Supplies,Storage,Filing Box,1359.82,2,119.64
+686,CA-100685,2020-05-15,2020-05-19,Second Class,Customer 32,Home Office,Washington,United States,Technology,Accessories,USB Cable,865.62,7,211.77
+687,CA-100686,2020-05-16,2020-05-18,First Class,Customer 362,Home Office,Ohio,United States,Furniture,Chairs,Recliner,1349.38,9,9.08
+688,CA-100687,2020-05-17,2020-05-21,First Class,Customer 108,Corporate,Washington,United States,Technology,Machines,Printer A4,280.15,5,117.85
+689,CA-100688,2020-05-17,2020-05-22,First Class,Customer 123,Corporate,Washington,United States,Furniture,Bookcases,Steel Bookcase,678.16,1,393.09
+690,CA-100689,2020-05-18,2020-05-19,Same Day,Customer 9,Consumer,Illinois,United States,Technology,Machines,Printer A4,480.27,5,85.81
+691,CA-100690,2020-05-19,2020-05-24,First Class,Customer 106,Consumer,Georgia,United States,Office Supplies,Art,Sketch Pad,185.52,2,370.93
+692,CA-100691,2020-05-19,2020-05-20,Same Day,Customer 101,Home Office,Texas,United States,Office Supplies,Binders,3-Ring Binder,1407.58,4,232.83
+693,CA-100692,2020-05-20,2020-05-26,First Class,Customer 10,Corporate,Florida,United States,Technology,Phones,Smartphone X,1109.13,5,129.61
+694,CA-100693,2020-05-21,2020-05-23,Same Day,Customer 101,Home Office,California,United States,Technology,Accessories,USB Cable,1077.93,9,132.32
+695,CA-100694,2020-05-22,2020-05-23,Standard Class,Customer 260,Consumer,California,United States,Furniture,Chairs,Leather Chair,1112.6,9,96.8
+696,CA-100695,2020-05-22,2020-05-24,Second Class,Customer 167,Corporate,California,United States,Technology,Phones,Basic Phone,1114.84,4,84.97
+697,CA-100696,2020-05-23,2020-05-24,Standard Class,Customer 294,Home Office,Illinois,United States,Technology,Machines,Fax Machine,877.04,6,18.28
+698,CA-100697,2020-05-24,2020-05-30,First Class,Customer 239,Home Office,Ohio,United States,Furniture,Bookcases,Steel Bookcase,880.02,7,-46.69
+699,CA-100698,2020-05-25,2020-05-26,First Class,Customer 461,Home Office,New York,United States,Technology,Machines,Fax Machine,1285.97,1,272.77
+700,CA-100699,2020-05-25,2020-05-27,Second Class,Customer 242,Home Office,Florida,United States,Office Supplies,Art,Sketch Pad,1450.23,6,260.1
+701,CA-100700,2020-05-26,2020-05-30,First Class,Customer 151,Consumer,Washington,United States,Furniture,Bookcases,Steel Bookcase,628.66,7,21.3
+702,CA-100701,2020-05-27,2020-05-29,Standard Class,Customer 62,Home Office,Washington,United States,Technology,Phones,Basic Phone,1259.98,3,87.21
+703,CA-100702,2020-05-27,2020-05-29,Same Day,Customer 42,Consumer,Washington,United States,Technology,Phones,Basic Phone,117.58,2,319.25
+704,CA-100703,2020-05-28,2020-05-31,Second Class,Customer 392,Consumer,Florida,United States,Technology,Phones,Basic Phone,693.23,6,108.35
+705,CA-100704,2020-05-29,2020-05-30,Second Class,Customer 58,Consumer,Illinois,United States,Furniture,Bookcases,Wooden Shelf,280.53,5,-14.35
+706,CA-100705,2020-05-30,2020-05-31,Second Class,Customer 334,Consumer,Illinois,United States,Technology,Phones,Basic Phone,645.39,3,302.58
+707,CA-100706,2020-05-30,2020-06-01,First Class,Customer 21,Home Office,Georgia,United States,Furniture,Bookcases,Steel Bookcase,1480.1,6,358.99
+708,CA-100707,2020-05-31,2020-06-05,Same Day,Customer 277,Corporate,Ohio,United States,Office Supplies,Storage,Filing Box,681.97,6,350.7
+709,CA-100708,2020-06-01,2020-06-04,Standard Class,Customer 277,Home Office,California,United States,Office Supplies,Paper,Copy Paper 500pk,1236.35,1,399.46
+710,CA-100709,2020-06-02,2020-06-06,Second Class,Customer 354,Consumer,Georgia,United States,Technology,Phones,Smartphone X,539.84,7,-16.55
+711,CA-100710,2020-06-02,2020-06-03,Second Class,Customer 322,Home Office,New York,United States,Technology,Machines,Fax Machine,505.64,1,359.32
+712,CA-100711,2020-06-03,2020-06-06,First Class,Customer 258,Home Office,Illinois,United States,Technology,Accessories,Bluetooth Headset,917.24,4,304.69
+713,CA-100712,2020-06-04,2020-06-05,First Class,Customer 36,Consumer,Florida,United States,Technology,Phones,Smartphone X,1493.16,5,380.13
+714,CA-100713,2020-06-05,2020-06-06,Same Day,Customer 307,Corporate,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,91.32,4,221.46
+715,CA-100714,2020-06-05,2020-06-08,First Class,Customer 279,Consumer,California,United States,Office Supplies,Binders,3-Ring Binder,1003.66,2,116.94
+716,CA-100715,2020-06-06,2020-06-09,Second Class,Customer 76,Consumer,Washington,United States,Technology,Phones,Smartphone X,53.42,3,209.42
+717,CA-100716,2020-06-07,2020-06-09,Same Day,Customer 430,Home Office,Florida,United States,Furniture,Chairs,Ergonomic Chair,357.81,7,179.99
+718,CA-100717,2020-06-07,2020-06-13,First Class,Customer 254,Corporate,Ohio,United States,Office Supplies,Storage,Plastic Crate,1309.42,2,340.59
+719,CA-100718,2020-06-08,2020-06-14,Same Day,Customer 255,Home Office,New York,United States,Office Supplies,Art,Sketch Pad,397.42,9,340.18
+720,CA-100719,2020-06-09,2020-06-10,Same Day,Customer 204,Corporate,New York,United States,Office Supplies,Paper,Premium Paper,525.34,4,326.85
+721,CA-100720,2020-06-10,2020-06-14,First Class,Customer 88,Consumer,California,United States,Office Supplies,Binders,3-Ring Binder,413.84,4,53.64
+722,CA-100721,2020-06-10,2020-06-12,Standard Class,Customer 380,Home Office,Texas,United States,Technology,Phones,Smartphone X,739.07,5,270.02
+723,CA-100722,2020-06-11,2020-06-17,Second Class,Customer 479,Home Office,Florida,United States,Office Supplies,Binders,3-Ring Binder,866.93,1,58.72
+724,CA-100723,2020-06-12,2020-06-17,Standard Class,Customer 179,Corporate,Texas,United States,Technology,Machines,Printer A4,1016.92,6,171.44
+725,CA-100724,2020-06-13,2020-06-16,Standard Class,Customer 342,Corporate,New York,United States,Technology,Accessories,USB Cable,1266.5,2,89.35
+726,CA-100725,2020-06-13,2020-06-15,Same Day,Customer 138,Home Office,Georgia,United States,Technology,Phones,Basic Phone,727.91,1,229.11
+727,CA-100726,2020-06-14,2020-06-17,Second Class,Customer 24,Corporate,Florida,United States,Furniture,Tables,Wood Table,619.66,9,47.85
+728,CA-100727,2020-06-15,2020-06-21,First Class,Customer 479,Consumer,Georgia,United States,Technology,Machines,Printer A4,669.37,5,-19.38
+729,CA-100728,2020-06-15,2020-06-16,First Class,Customer 337,Consumer,Texas,United States,Furniture,Tables,Meeting Table,23.83,6,259.26
+730,CA-100729,2020-06-16,2020-06-19,First Class,Customer 444,Corporate,Florida,United States,Furniture,Chairs,Leather Chair,497.42,6,86.84
+731,CA-100730,2020-06-17,2020-06-21,Second Class,Customer 120,Corporate,California,United States,Furniture,Bookcases,Steel Bookcase,83.6,9,248.04
+732,CA-100731,2020-06-18,2020-06-23,Standard Class,Customer 11,Corporate,Ohio,United States,Furniture,Tables,Meeting Table,856.1,3,163.5
+733,CA-100732,2020-06-18,2020-06-21,Second Class,Customer 327,Consumer,Texas,United States,Furniture,Tables,Meeting Table,1073.12,3,-26.98
+734,CA-100733,2020-06-19,2020-06-20,Same Day,Customer 199,Home Office,California,United States,Office Supplies,Paper,Copy Paper 500pk,758.68,9,-26.28
+735,CA-100734,2020-06-20,2020-06-26,Same Day,Customer 89,Home Office,Florida,United States,Furniture,Bookcases,Wooden Shelf,1062.89,6,85.81
+736,CA-100735,2020-06-21,2020-06-26,First Class,Customer 274,Corporate,Illinois,United States,Furniture,Chairs,Ergonomic Chair,1148.34,1,156.26
+737,CA-100736,2020-06-21,2020-06-27,Standard Class,Customer 163,Corporate,Florida,United States,Furniture,Chairs,Leather Chair,751.28,2,49.15
+738,CA-100737,2020-06-22,2020-06-27,First Class,Customer 301,Consumer,New York,United States,Office Supplies,Binders,3-Ring Binder,703.56,5,242.3
+739,CA-100738,2020-06-23,2020-06-28,First Class,Customer 38,Consumer,Ohio,United States,Office Supplies,Binders,3-Ring Binder,78.72,7,11.05
+740,CA-100739,2020-06-24,2020-06-29,Standard Class,Customer 125,Corporate,New York,United States,Office Supplies,Paper,Copy Paper 500pk,683.62,3,281.16
+741,CA-100740,2020-06-24,2020-06-30,Standard Class,Customer 203,Home Office,California,United States,Technology,Accessories,Bluetooth Headset,1184.7,4,244.4
+742,CA-100741,2020-06-25,2020-06-28,First Class,Customer 338,Home Office,California,United States,Furniture,Bookcases,Steel Bookcase,524.93,2,-20.63
+743,CA-100742,2020-06-26,2020-06-29,Standard Class,Customer 84,Home Office,Ohio,United States,Technology,Machines,Printer A4,977.03,7,295.54
+744,CA-100743,2020-06-26,2020-06-28,Same Day,Customer 230,Consumer,Ohio,United States,Technology,Accessories,USB Cable,101.04,5,336.25
+745,CA-100744,2020-06-27,2020-07-03,Same Day,Customer 177,Home Office,Texas,United States,Office Supplies,Binders,Heavy Duty Binder,599.95,5,-20.28
+746,CA-100745,2020-06-28,2020-06-30,Same Day,Customer 261,Corporate,Ohio,United States,Furniture,Tables,Meeting Table,1025.36,6,88.12
+747,CA-100746,2020-06-29,2020-07-04,Same Day,Customer 208,Home Office,New York,United States,Technology,Phones,Basic Phone,898.54,4,272.08
+748,CA-100747,2020-06-29,2020-07-02,Same Day,Customer 264,Consumer,Washington,United States,Furniture,Tables,Meeting Table,1106.56,6,327.48
+749,CA-100748,2020-06-30,2020-07-04,Same Day,Customer 58,Corporate,Ohio,United States,Technology,Accessories,Bluetooth Headset,385.12,6,319.23
+750,CA-100749,2020-07-01,2020-07-05,Second Class,Customer 374,Consumer,Illinois,United States,Office Supplies,Paper,Copy Paper 500pk,821.98,6,33.97
+751,CA-100750,2020-07-02,2020-07-08,First Class,Customer 14,Consumer,California,United States,Technology,Machines,Printer A4,1261.32,6,-27.95
+752,CA-100751,2020-07-02,2020-07-07,First Class,Customer 305,Home Office,Florida,United States,Furniture,Chairs,Ergonomic Chair,896.54,8,384.95
+753,CA-100752,2020-07-03,2020-07-05,Standard Class,Customer 322,Consumer,California,United States,Technology,Phones,Smartphone X,1340.21,4,77.71
+754,CA-100753,2020-07-04,2020-07-09,First Class,Customer 6,Consumer,Texas,United States,Furniture,Bookcases,Steel Bookcase,120.73,4,104.49
+755,CA-100754,2020-07-04,2020-07-08,Standard Class,Customer 293,Home Office,Georgia,United States,Office Supplies,Paper,Premium Paper,110.83,2,325.51
+756,CA-100755,2020-07-05,2020-07-11,Second Class,Customer 495,Home Office,Illinois,United States,Furniture,Chairs,Ergonomic Chair,650.82,5,-34.96
+757,CA-100756,2020-07-06,2020-07-08,First Class,Customer 24,Home Office,California,United States,Technology,Machines,Fax Machine,356.9,1,-43.41
+758,CA-100757,2020-07-07,2020-07-08,First Class,Customer 218,Home Office,Florida,United States,Technology,Accessories,Bluetooth Headset,239.36,9,107.85
+759,CA-100758,2020-07-07,2020-07-08,Standard Class,Customer 178,Home Office,Ohio,United States,Technology,Phones,Smartphone X,252.3,2,392.77
+760,CA-100759,2020-07-08,2020-07-13,Same Day,Customer 79,Corporate,California,United States,Technology,Machines,Printer A4,392.15,1,353.12
+761,CA-100760,2020-07-09,2020-07-13,Second Class,Customer 1,Home Office,Georgia,United States,Technology,Machines,Fax Machine,1452.65,2,257.79
+762,CA-100761,2020-07-10,2020-07-13,Second Class,Customer 325,Home Office,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,220.08,9,181.65
+763,CA-100762,2020-07-10,2020-07-14,Same Day,Customer 181,Corporate,Texas,United States,Technology,Phones,Basic Phone,1260.83,4,25.08
+764,CA-100763,2020-07-11,2020-07-16,Standard Class,Customer 90,Consumer,California,United States,Furniture,Tables,Meeting Table,347.94,4,257.2
+765,CA-100764,2020-07-12,2020-07-16,Same Day,Customer 238,Corporate,New York,United States,Technology,Machines,Printer A4,640.05,1,23.63
+766,CA-100765,2020-07-13,2020-07-16,Second Class,Customer 211,Home Office,Washington,United States,Furniture,Bookcases,Wooden Shelf,1031.58,3,309.35
+767,CA-100766,2020-07-13,2020-07-17,First Class,Customer 389,Consumer,Texas,United States,Office Supplies,Art,Sketch Pad,947.8,7,47.99
+768,CA-100767,2020-07-14,2020-07-15,Second Class,Customer 417,Corporate,California,United States,Office Supplies,Art,Sketch Pad,1411.04,5,343.63
+769,CA-100768,2020-07-15,2020-07-17,Second Class,Customer 335,Consumer,Florida,United States,Office Supplies,Paper,Copy Paper 500pk,951.6,9,65.72
+770,CA-100769,2020-07-15,2020-07-21,First Class,Customer 499,Corporate,Illinois,United States,Office Supplies,Binders,3-Ring Binder,147.86,7,55.76
+771,CA-100770,2020-07-16,2020-07-20,Standard Class,Customer 112,Consumer,California,United States,Office Supplies,Art,Sketch Pad,30.28,2,360.67
+772,CA-100771,2020-07-17,2020-07-22,Same Day,Customer 300,Corporate,Florida,United States,Office Supplies,Paper,Premium Paper,623.49,1,384.45
+773,CA-100772,2020-07-18,2020-07-19,Standard Class,Customer 67,Corporate,Texas,United States,Furniture,Tables,Wood Table,1466.27,9,-22.21
+774,CA-100773,2020-07-18,2020-07-24,First Class,Customer 430,Consumer,New York,United States,Furniture,Bookcases,Wooden Shelf,570.58,9,104.0
+775,CA-100774,2020-07-19,2020-07-24,Standard Class,Customer 297,Home Office,Florida,United States,Furniture,Bookcases,Wooden Shelf,210.91,7,76.66
+776,CA-100775,2020-07-20,2020-07-24,Standard Class,Customer 256,Home Office,Ohio,United States,Technology,Accessories,USB Cable,747.63,5,150.65
+777,CA-100776,2020-07-21,2020-07-24,Second Class,Customer 3,Corporate,California,United States,Furniture,Tables,Wood Table,752.55,6,212.01
+778,CA-100777,2020-07-21,2020-07-22,Same Day,Customer 450,Home Office,Ohio,United States,Office Supplies,Art,Marker Set,520.43,1,348.97
+779,CA-100778,2020-07-22,2020-07-26,Standard Class,Customer 181,Home Office,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,220.75,8,-37.04
+780,CA-100779,2020-07-23,2020-07-24,First Class,Customer 276,Consumer,New York,United States,Office Supplies,Storage,Plastic Crate,263.27,8,346.89
+781,CA-100780,2020-07-23,2020-07-25,First Class,Customer 190,Home Office,Georgia,United States,Furniture,Bookcases,Steel Bookcase,33.55,3,-46.12
+782,CA-100781,2020-07-24,2020-07-29,First Class,Customer 97,Home Office,Georgia,United States,Office Supplies,Binders,3-Ring Binder,636.92,9,15.48
+783,CA-100782,2020-07-25,2020-07-29,Second Class,Customer 453,Consumer,Texas,United States,Technology,Machines,Fax Machine,270.94,8,56.52
+784,CA-100783,2020-07-26,2020-07-27,First Class,Customer 18,Corporate,Washington,United States,Furniture,Tables,Wood Table,1301.18,1,193.56
+785,CA-100784,2020-07-26,2020-07-27,Second Class,Customer 422,Corporate,California,United States,Office Supplies,Binders,Heavy Duty Binder,1054.61,1,166.08
+786,CA-100785,2020-07-27,2020-07-28,Same Day,Customer 476,Corporate,California,United States,Office Supplies,Binders,Heavy Duty Binder,679.44,8,217.36
+787,CA-100786,2020-07-28,2020-07-30,First Class,Customer 140,Home Office,Illinois,United States,Technology,Accessories,Bluetooth Headset,379.26,6,158.44
+788,CA-100787,2020-07-29,2020-08-03,Second Class,Customer 233,Corporate,Washington,United States,Office Supplies,Storage,Plastic Crate,687.48,8,-5.38
+789,CA-100788,2020-07-29,2020-07-31,First Class,Customer 186,Corporate,New York,United States,Technology,Machines,Printer A4,251.03,2,333.91
+790,CA-100789,2020-07-30,2020-07-31,First Class,Customer 323,Corporate,Ohio,United States,Office Supplies,Storage,Plastic Crate,47.2,6,111.44
+791,CA-100790,2020-07-31,2020-08-03,Same Day,Customer 63,Consumer,Texas,United States,Furniture,Chairs,Recliner,371.95,4,299.57
+792,CA-100791,2020-08-01,2020-08-05,First Class,Customer 314,Corporate,Washington,United States,Furniture,Chairs,Leather Chair,41.88,8,125.23
+793,CA-100792,2020-08-01,2020-08-03,Second Class,Customer 192,Home Office,Texas,United States,Technology,Accessories,Bluetooth Headset,619.64,9,-41.16
+794,CA-100793,2020-08-02,2020-08-05,Standard Class,Customer 334,Consumer,Georgia,United States,Technology,Accessories,USB Cable,1287.92,8,15.97
+795,CA-100794,2020-08-03,2020-08-08,Second Class,Customer 321,Consumer,New York,United States,Furniture,Chairs,Recliner,951.46,2,115.93
+796,CA-100795,2020-08-03,2020-08-04,First Class,Customer 379,Corporate,Florida,United States,Office Supplies,Storage,Filing Box,782.75,4,-13.7
+797,CA-100796,2020-08-04,2020-08-09,Second Class,Customer 85,Home Office,Washington,United States,Technology,Machines,Fax Machine,329.57,6,385.69
+798,CA-100797,2020-08-05,2020-08-11,Second Class,Customer 115,Home Office,New York,United States,Technology,Machines,Printer A4,568.63,1,73.09
+799,CA-100798,2020-08-06,2020-08-11,Second Class,Customer 58,Consumer,Florida,United States,Technology,Phones,Basic Phone,1053.54,3,-27.72
+800,CA-100799,2020-08-06,2020-08-07,Standard Class,Customer 121,Corporate,Illinois,United States,Furniture,Chairs,Ergonomic Chair,1071.99,6,250.3
+801,CA-100800,2020-08-07,2020-08-10,Same Day,Customer 48,Consumer,California,United States,Furniture,Chairs,Recliner,974.14,3,336.97
+802,CA-100801,2020-08-08,2020-08-13,Second Class,Customer 175,Corporate,New York,United States,Technology,Machines,Fax Machine,1144.99,2,232.07
+803,CA-100802,2020-08-09,2020-08-11,Same Day,Customer 16,Corporate,Florida,United States,Furniture,Bookcases,Steel Bookcase,685.16,6,339.9
+804,CA-100803,2020-08-09,2020-08-13,Second Class,Customer 488,Corporate,Ohio,United States,Furniture,Chairs,Leather Chair,1284.95,8,-14.42
+805,CA-100804,2020-08-10,2020-08-11,First Class,Customer 325,Corporate,Georgia,United States,Office Supplies,Paper,Premium Paper,537.32,2,263.54
+806,CA-100805,2020-08-11,2020-08-13,Second Class,Customer 60,Home Office,Georgia,United States,Furniture,Tables,Meeting Table,1204.36,2,339.97
+807,CA-100806,2020-08-11,2020-08-12,Second Class,Customer 153,Consumer,California,United States,Technology,Accessories,USB Cable,682.63,5,-2.39
+808,CA-100807,2020-08-12,2020-08-17,First Class,Customer 440,Consumer,Texas,United States,Technology,Phones,Smartphone X,1425.67,4,212.98
+809,CA-100808,2020-08-13,2020-08-14,Same Day,Customer 189,Corporate,California,United States,Technology,Accessories,USB Cable,87.87,8,131.58
+810,CA-100809,2020-08-14,2020-08-15,Same Day,Customer 330,Corporate,Georgia,United States,Technology,Machines,Fax Machine,1191.96,5,187.49
+811,CA-100810,2020-08-14,2020-08-17,Standard Class,Customer 16,Corporate,Florida,United States,Furniture,Bookcases,Steel Bookcase,1168.75,1,-34.18
+812,CA-100811,2020-08-15,2020-08-16,Standard Class,Customer 472,Home Office,Florida,United States,Technology,Phones,Smartphone X,1448.45,4,75.15
+813,CA-100812,2020-08-16,2020-08-22,First Class,Customer 481,Home Office,California,United States,Furniture,Tables,Wood Table,1065.4,6,138.52
+814,CA-100813,2020-08-17,2020-08-23,First Class,Customer 302,Home Office,Texas,United States,Furniture,Tables,Wood Table,1114.28,9,39.19
+815,CA-100814,2020-08-17,2020-08-21,Same Day,Customer 442,Consumer,Ohio,United States,Technology,Machines,Printer A4,426.29,1,183.64
+816,CA-100815,2020-08-18,2020-08-20,Second Class,Customer 282,Consumer,Florida,United States,Office Supplies,Storage,Plastic Crate,485.69,4,195.17
+817,CA-100816,2020-08-19,2020-08-22,First Class,Customer 267,Home Office,California,United States,Technology,Accessories,USB Cable,794.46,5,-0.47
+818,CA-100817,2020-08-20,2020-08-25,Standard Class,Customer 107,Corporate,Florida,United States,Technology,Accessories,Bluetooth Headset,177.16,5,40.32
+819,CA-100818,2020-08-20,2020-08-23,Standard Class,Customer 371,Home Office,Florida,United States,Office Supplies,Art,Marker Set,959.33,6,369.94
+820,CA-100819,2020-08-21,2020-08-27,Standard Class,Customer 398,Corporate,Texas,United States,Office Supplies,Storage,Filing Box,1314.52,5,290.44
+821,CA-100820,2020-08-22,2020-08-28,Same Day,Customer 412,Home Office,Ohio,United States,Technology,Phones,Smartphone X,266.45,3,-27.35
+822,CA-100821,2020-08-22,2020-08-27,Same Day,Customer 372,Corporate,Ohio,United States,Furniture,Chairs,Leather Chair,1086.38,3,249.54
+823,CA-100822,2020-08-23,2020-08-28,Second Class,Customer 442,Corporate,California,United States,Furniture,Chairs,Leather Chair,677.85,9,393.96
+824,CA-100823,2020-08-24,2020-08-30,First Class,Customer 396,Consumer,Texas,United States,Technology,Phones,Basic Phone,557.24,2,348.5
+825,CA-100824,2020-08-25,2020-08-31,Same Day,Customer 158,Consumer,Georgia,United States,Office Supplies,Storage,Plastic Crate,764.09,7,-0.44
+826,CA-100825,2020-08-25,2020-08-31,Standard Class,Customer 168,Home Office,Ohio,United States,Office Supplies,Binders,3-Ring Binder,139.28,2,-8.37
+827,CA-100826,2020-08-26,2020-08-27,First Class,Customer 156,Home Office,Ohio,United States,Technology,Accessories,USB Cable,216.16,2,328.99
+828,CA-100827,2020-08-27,2020-08-29,Same Day,Customer 379,Corporate,Illinois,United States,Furniture,Tables,Wood Table,977.13,3,295.28
+829,CA-100828,2020-08-28,2020-09-01,First Class,Customer 100,Consumer,California,United States,Office Supplies,Art,Sketch Pad,1024.27,6,5.49
+830,CA-100829,2020-08-28,2020-09-01,First Class,Customer 190,Home Office,Florida,United States,Furniture,Tables,Meeting Table,782.69,9,301.26
+831,CA-100830,2020-08-29,2020-09-02,Same Day,Customer 409,Home Office,Illinois,United States,Technology,Accessories,Bluetooth Headset,186.45,4,-18.32
+832,CA-100831,2020-08-30,2020-09-03,First Class,Customer 360,Home Office,Ohio,United States,Furniture,Bookcases,Wooden Shelf,265.88,4,21.62
+833,CA-100832,2020-08-30,2020-09-01,Second Class,Customer 304,Home Office,Texas,United States,Technology,Machines,Printer A4,327.19,2,194.86
+834,CA-100833,2020-08-31,2020-09-03,Same Day,Customer 74,Home Office,Florida,United States,Furniture,Chairs,Leather Chair,20.77,9,158.71
+835,CA-100834,2020-09-01,2020-09-04,Standard Class,Customer 22,Home Office,Washington,United States,Technology,Machines,Printer A4,1376.81,1,347.27
+836,CA-100835,2020-09-02,2020-09-05,Same Day,Customer 492,Consumer,New York,United States,Furniture,Tables,Wood Table,1355.03,6,338.6
+837,CA-100836,2020-09-02,2020-09-06,First Class,Customer 200,Consumer,Illinois,United States,Office Supplies,Binders,3-Ring Binder,998.31,1,325.99
+838,CA-100837,2020-09-03,2020-09-06,Second Class,Customer 235,Consumer,Illinois,United States,Furniture,Bookcases,Wooden Shelf,296.44,8,311.74
+839,CA-100838,2020-09-04,2020-09-07,Standard Class,Customer 199,Home Office,Washington,United States,Furniture,Chairs,Leather Chair,805.52,2,86.33
+840,CA-100839,2020-09-05,2020-09-07,Standard Class,Customer 278,Home Office,Georgia,United States,Office Supplies,Art,Sketch Pad,1322.47,7,265.97
+841,CA-100840,2020-09-05,2020-09-10,First Class,Customer 348,Corporate,Georgia,United States,Technology,Machines,Printer A4,1167.97,6,204.52
+842,CA-100841,2020-09-06,2020-09-11,Second Class,Customer 289,Consumer,Washington,United States,Technology,Machines,Printer A4,1333.52,4,277.79
+843,CA-100842,2020-09-07,2020-09-08,Second Class,Customer 65,Consumer,Ohio,United States,Furniture,Chairs,Leather Chair,973.34,6,228.15
+844,CA-100843,2020-09-08,2020-09-12,Standard Class,Customer 409,Consumer,California,United States,Office Supplies,Art,Sketch Pad,1004.66,9,133.91
+845,CA-100844,2020-09-08,2020-09-14,First Class,Customer 312,Consumer,Georgia,United States,Furniture,Bookcases,Wooden Shelf,809.45,7,139.68
+846,CA-100845,2020-09-09,2020-09-13,First Class,Customer 358,Home Office,Ohio,United States,Office Supplies,Art,Marker Set,432.99,8,-2.65
+847,CA-100846,2020-09-10,2020-09-13,First Class,Customer 396,Home Office,Georgia,United States,Technology,Accessories,Bluetooth Headset,1470.11,1,70.71
+848,CA-100847,2020-09-10,2020-09-12,Second Class,Customer 333,Home Office,Ohio,United States,Technology,Machines,Printer A4,1381.55,8,379.76
+849,CA-100848,2020-09-11,2020-09-14,First Class,Customer 223,Home Office,California,United States,Furniture,Chairs,Leather Chair,707.36,2,211.97
+850,CA-100849,2020-09-12,2020-09-18,First Class,Customer 153,Consumer,Ohio,United States,Office Supplies,Art,Marker Set,510.86,8,222.87
+851,CA-100850,2020-09-13,2020-09-17,First Class,Customer 345,Home Office,New York,United States,Furniture,Chairs,Recliner,1421.92,6,220.24
+852,CA-100851,2020-09-13,2020-09-18,First Class,Customer 498,Corporate,Illinois,United States,Technology,Machines,Printer A4,944.61,3,396.32
+853,CA-100852,2020-09-14,2020-09-16,Second Class,Customer 369,Home Office,Illinois,United States,Furniture,Bookcases,Steel Bookcase,1041.63,8,148.27
+854,CA-100853,2020-09-15,2020-09-21,Standard Class,Customer 181,Consumer,California,United States,Furniture,Tables,Meeting Table,1440.53,3,185.22
+855,CA-100854,2020-09-16,2020-09-17,First Class,Customer 426,Consumer,Ohio,United States,Office Supplies,Storage,Filing Box,311.8,7,128.22
+856,CA-100855,2020-09-16,2020-09-22,Same Day,Customer 182,Consumer,Illinois,United States,Office Supplies,Storage,Filing Box,407.78,4,-23.79
+857,CA-100856,2020-09-17,2020-09-20,Standard Class,Customer 184,Consumer,Florida,United States,Furniture,Tables,Meeting Table,1151.44,4,274.65
+858,CA-100857,2020-09-18,2020-09-21,Second Class,Customer 464,Corporate,Illinois,United States,Furniture,Tables,Wood Table,1000.46,7,1.63
+859,CA-100858,2020-09-18,2020-09-23,Standard Class,Customer 162,Home Office,Illinois,United States,Office Supplies,Art,Sketch Pad,1085.64,3,39.19
+860,CA-100859,2020-09-19,2020-09-21,Second Class,Customer 318,Home Office,Illinois,United States,Furniture,Bookcases,Steel Bookcase,829.77,2,-27.68
+861,CA-100860,2020-09-20,2020-09-21,Same Day,Customer 128,Corporate,California,United States,Technology,Accessories,Bluetooth Headset,1083.23,6,258.34
+862,CA-100861,2020-09-21,2020-09-24,First Class,Customer 318,Home Office,California,United States,Technology,Accessories,Bluetooth Headset,1218.14,2,333.39
+863,CA-100862,2020-09-21,2020-09-22,Standard Class,Customer 175,Corporate,Florida,United States,Technology,Machines,Fax Machine,1236.73,6,308.4
+864,CA-100863,2020-09-22,2020-09-24,Second Class,Customer 499,Home Office,Ohio,United States,Furniture,Chairs,Leather Chair,1125.67,8,216.62
+865,CA-100864,2020-09-23,2020-09-24,Second Class,Customer 396,Consumer,Texas,United States,Office Supplies,Art,Sketch Pad,406.41,4,122.62
+866,CA-100865,2020-09-24,2020-09-28,Same Day,Customer 311,Consumer,Ohio,United States,Technology,Accessories,Bluetooth Headset,330.46,4,149.67
+867,CA-100866,2020-09-24,2020-09-26,Same Day,Customer 11,Consumer,Florida,United States,Technology,Accessories,Bluetooth Headset,1444.62,7,-13.97
+868,CA-100867,2020-09-25,2020-09-28,Standard Class,Customer 229,Home Office,Georgia,United States,Technology,Machines,Fax Machine,1158.35,9,75.71
+869,CA-100868,2020-09-26,2020-09-27,First Class,Customer 34,Home Office,Florida,United States,Furniture,Tables,Wood Table,140.86,2,44.24
+870,CA-100869,2020-09-27,2020-09-28,Second Class,Customer 428,Home Office,Ohio,United States,Technology,Phones,Basic Phone,1439.88,7,-20.0
+871,CA-100870,2020-09-27,2020-10-03,Second Class,Customer 26,Home Office,California,United States,Office Supplies,Art,Marker Set,1288.26,9,355.73
+872,CA-100871,2020-09-28,2020-10-02,Standard Class,Customer 326,Consumer,California,United States,Technology,Machines,Fax Machine,752.03,7,271.55
+873,CA-100872,2020-09-29,2020-09-30,First Class,Customer 262,Corporate,Texas,United States,Furniture,Chairs,Leather Chair,744.76,9,263.36
+874,CA-100873,2020-09-29,2020-10-02,Standard Class,Customer 489,Corporate,Ohio,United States,Technology,Phones,Smartphone X,785.14,4,82.57
+875,CA-100874,2020-09-30,2020-10-05,Second Class,Customer 86,Consumer,California,United States,Technology,Phones,Smartphone X,7.39,4,379.83
+876,CA-100875,2020-10-01,2020-10-06,Second Class,Customer 118,Consumer,Ohio,United States,Office Supplies,Storage,Filing Box,236.49,4,318.44
+877,CA-100876,2020-10-02,2020-10-06,Second Class,Customer 149,Corporate,Georgia,United States,Furniture,Tables,Wood Table,826.9,1,-14.67
+878,CA-100877,2020-10-02,2020-10-03,First Class,Customer 353,Corporate,Ohio,United States,Office Supplies,Art,Sketch Pad,409.67,8,206.01
+879,CA-100878,2020-10-03,2020-10-04,Second Class,Customer 218,Consumer,New York,United States,Office Supplies,Art,Sketch Pad,1005.39,1,161.82
+880,CA-100879,2020-10-04,2020-10-10,First Class,Customer 48,Home Office,Illinois,United States,Furniture,Tables,Meeting Table,1044.2,3,334.48
+881,CA-100880,2020-10-05,2020-10-09,Same Day,Customer 203,Consumer,California,United States,Furniture,Bookcases,Steel Bookcase,672.3,5,218.38
+882,CA-100881,2020-10-05,2020-10-09,First Class,Customer 375,Home Office,New York,United States,Office Supplies,Binders,Heavy Duty Binder,197.95,6,354.82
+883,CA-100882,2020-10-06,2020-10-12,Second Class,Customer 88,Consumer,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,90.36,1,-4.17
+884,CA-100883,2020-10-07,2020-10-13,First Class,Customer 106,Consumer,Florida,United States,Technology,Accessories,USB Cable,1089.57,6,132.86
+885,CA-100884,2020-10-07,2020-10-10,Same Day,Customer 52,Home Office,California,United States,Office Supplies,Art,Sketch Pad,1212.71,2,264.79
+886,CA-100885,2020-10-08,2020-10-13,Second Class,Customer 266,Corporate,Illinois,United States,Furniture,Tables,Wood Table,960.87,8,155.39
+887,CA-100886,2020-10-09,2020-10-12,First Class,Customer 109,Corporate,Illinois,United States,Technology,Machines,Printer A4,744.42,3,-9.28
+888,CA-100887,2020-10-10,2020-10-11,Same Day,Customer 2,Corporate,New York,United States,Technology,Phones,Basic Phone,649.26,2,147.11
+889,CA-100888,2020-10-10,2020-10-12,Same Day,Customer 257,Home Office,Texas,United States,Office Supplies,Storage,Filing Box,103.04,5,83.28
+890,CA-100889,2020-10-11,2020-10-17,Same Day,Customer 82,Consumer,Illinois,United States,Furniture,Chairs,Recliner,462.11,4,99.4
+891,CA-100890,2020-10-12,2020-10-16,First Class,Customer 311,Consumer,Georgia,United States,Office Supplies,Paper,Premium Paper,1212.52,5,-31.26
+892,CA-100891,2020-10-13,2020-10-14,First Class,Customer 435,Home Office,New York,United States,Furniture,Tables,Meeting Table,69.93,6,244.95
+893,CA-100892,2020-10-13,2020-10-18,First Class,Customer 387,Corporate,New York,United States,Furniture,Chairs,Ergonomic Chair,29.11,7,83.83
+894,CA-100893,2020-10-14,2020-10-19,Standard Class,Customer 106,Corporate,California,United States,Office Supplies,Binders,Heavy Duty Binder,1017.17,3,111.49
+895,CA-100894,2020-10-15,2020-10-21,Second Class,Customer 129,Consumer,Florida,United States,Office Supplies,Art,Marker Set,10.85,9,132.88
+896,CA-100895,2020-10-16,2020-10-22,Standard Class,Customer 204,Corporate,New York,United States,Furniture,Bookcases,Wooden Shelf,344.85,4,174.19
+897,CA-100896,2020-10-16,2020-10-17,First Class,Customer 37,Home Office,New York,United States,Technology,Phones,Basic Phone,138.56,7,160.87
+898,CA-100897,2020-10-17,2020-10-22,Second Class,Customer 161,Corporate,Illinois,United States,Office Supplies,Paper,Copy Paper 500pk,896.12,6,101.81
+899,CA-100898,2020-10-18,2020-10-23,Same Day,Customer 77,Consumer,Washington,United States,Technology,Accessories,Bluetooth Headset,1400.52,8,19.75
+900,CA-100899,2020-10-18,2020-10-19,Same Day,Customer 35,Consumer,Ohio,United States,Office Supplies,Paper,Copy Paper 500pk,665.65,1,293.91
+901,CA-100900,2020-10-19,2020-10-22,Second Class,Customer 325,Consumer,Texas,United States,Furniture,Tables,Wood Table,1323.9,9,-16.67
+902,CA-100901,2020-10-20,2020-10-21,First Class,Customer 105,Corporate,Ohio,United States,Office Supplies,Art,Marker Set,883.08,8,-49.36
+903,CA-100902,2020-10-21,2020-10-25,Standard Class,Customer 293,Home Office,Texas,United States,Office Supplies,Storage,Plastic Crate,433.84,1,219.18
+904,CA-100903,2020-10-21,2020-10-23,Same Day,Customer 48,Consumer,Florida,United States,Furniture,Tables,Wood Table,841.89,4,54.53
+905,CA-100904,2020-10-22,2020-10-24,Second Class,Customer 29,Home Office,Texas,United States,Office Supplies,Art,Sketch Pad,907.09,3,79.27
+906,CA-100905,2020-10-23,2020-10-27,Same Day,Customer 317,Corporate,Ohio,United States,Office Supplies,Binders,3-Ring Binder,535.75,7,198.54
+907,CA-100906,2020-10-24,2020-10-29,Standard Class,Customer 182,Consumer,Washington,United States,Furniture,Tables,Meeting Table,1293.51,1,197.75
+908,CA-100907,2020-10-24,2020-10-27,Second Class,Customer 369,Corporate,Washington,United States,Furniture,Chairs,Recliner,431.94,7,90.78
+909,CA-100908,2020-10-25,2020-10-26,First Class,Customer 457,Corporate,Georgia,United States,Office Supplies,Storage,Filing Box,332.99,3,190.94
+910,CA-100909,2020-10-26,2020-10-27,First Class,Customer 20,Consumer,Texas,United States,Furniture,Chairs,Recliner,273.59,6,-26.57
+911,CA-100910,2020-10-26,2020-10-30,Standard Class,Customer 290,Home Office,Texas,United States,Furniture,Chairs,Leather Chair,1403.95,3,269.4
+912,CA-100911,2020-10-27,2020-10-31,Second Class,Customer 245,Corporate,Washington,United States,Office Supplies,Binders,Heavy Duty Binder,354.98,2,182.92
+913,CA-100912,2020-10-28,2020-11-03,First Class,Customer 139,Consumer,New York,United States,Technology,Phones,Basic Phone,1378.19,5,20.44
+914,CA-100913,2020-10-29,2020-10-30,Standard Class,Customer 115,Home Office,Texas,United States,Furniture,Tables,Wood Table,1080.2,2,-11.57
+915,CA-100914,2020-10-29,2020-10-30,First Class,Customer 179,Consumer,Illinois,United States,Technology,Phones,Smartphone X,604.87,4,52.04
+916,CA-100915,2020-10-30,2020-11-01,Same Day,Customer 278,Consumer,New York,United States,Technology,Phones,Smartphone X,1104.54,9,359.31
+917,CA-100916,2020-10-31,2020-11-01,Standard Class,Customer 194,Consumer,Florida,United States,Technology,Accessories,USB Cable,800.88,7,271.81
+918,CA-100917,2020-11-01,2020-11-03,Same Day,Customer 315,Consumer,Georgia,United States,Furniture,Bookcases,Steel Bookcase,128.96,5,101.34
+919,CA-100918,2020-11-01,2020-11-02,Standard Class,Customer 439,Home Office,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,731.02,5,295.26
+920,CA-100919,2020-11-02,2020-11-04,First Class,Customer 253,Consumer,New York,United States,Office Supplies,Storage,Plastic Crate,1405.31,1,17.23
+921,CA-100920,2020-11-03,2020-11-05,Same Day,Customer 170,Corporate,Georgia,United States,Furniture,Tables,Meeting Table,578.43,2,167.53
+922,CA-100921,2020-11-04,2020-11-07,First Class,Customer 236,Home Office,Illinois,United States,Office Supplies,Binders,3-Ring Binder,348.43,3,336.48
+923,CA-100922,2020-11-04,2020-11-07,Same Day,Customer 291,Consumer,Ohio,United States,Furniture,Chairs,Leather Chair,1277.98,5,-18.64
+924,CA-100923,2020-11-05,2020-11-11,Same Day,Customer 48,Home Office,Washington,United States,Office Supplies,Storage,Filing Box,572.15,8,-5.51
+925,CA-100924,2020-11-06,2020-11-08,Standard Class,Customer 106,Consumer,Ohio,United States,Technology,Phones,Smartphone X,607.54,9,264.13
+926,CA-100925,2020-11-06,2020-11-12,Standard Class,Customer 205,Corporate,California,United States,Office Supplies,Storage,Filing Box,1421.7,5,122.23
+927,CA-100926,2020-11-07,2020-11-13,Standard Class,Customer 141,Corporate,New York,United States,Furniture,Tables,Wood Table,12.05,1,293.48
+928,CA-100927,2020-11-08,2020-11-13,Same Day,Customer 84,Corporate,Georgia,United States,Technology,Accessories,Bluetooth Headset,713.29,8,-8.1
+929,CA-100928,2020-11-09,2020-11-10,Standard Class,Customer 443,Home Office,Texas,United States,Technology,Phones,Smartphone X,1055.43,1,189.1
+930,CA-100929,2020-11-09,2020-11-13,Standard Class,Customer 46,Corporate,Illinois,United States,Technology,Accessories,Bluetooth Headset,1264.62,1,332.69
+931,CA-100930,2020-11-10,2020-11-11,First Class,Customer 66,Corporate,Florida,United States,Furniture,Tables,Meeting Table,656.89,9,109.11
+932,CA-100931,2020-11-11,2020-11-16,Second Class,Customer 8,Corporate,Georgia,United States,Furniture,Chairs,Leather Chair,491.92,9,86.44
+933,CA-100932,2020-11-12,2020-11-18,Same Day,Customer 210,Home Office,California,United States,Furniture,Chairs,Recliner,526.4,3,-12.48
+934,CA-100933,2020-11-12,2020-11-15,First Class,Customer 113,Consumer,Ohio,United States,Office Supplies,Storage,Filing Box,521.7,1,-32.54
+935,CA-100934,2020-11-13,2020-11-17,Standard Class,Customer 20,Consumer,New York,United States,Technology,Phones,Basic Phone,568.33,3,326.15
+936,CA-100935,2020-11-14,2020-11-17,Second Class,Customer 400,Consumer,Washington,United States,Furniture,Tables,Wood Table,423.11,2,269.11
+937,CA-100936,2020-11-14,2020-11-16,First Class,Customer 51,Consumer,Washington,United States,Technology,Machines,Fax Machine,1122.74,6,283.01
+938,CA-100937,2020-11-15,2020-11-19,First Class,Customer 128,Consumer,Texas,United States,Technology,Phones,Smartphone X,64.9,4,122.57
+939,CA-100938,2020-11-16,2020-11-21,First Class,Customer 340,Consumer,Florida,United States,Office Supplies,Paper,Copy Paper 500pk,671.37,2,398.56
+940,CA-100939,2020-11-17,2020-11-18,First Class,Customer 116,Consumer,Illinois,United States,Furniture,Chairs,Recliner,970.84,2,369.69
+941,CA-100940,2020-11-17,2020-11-20,First Class,Customer 279,Consumer,Illinois,United States,Furniture,Chairs,Ergonomic Chair,674.12,5,187.26
+942,CA-100941,2020-11-18,2020-11-19,Same Day,Customer 207,Corporate,Ohio,United States,Office Supplies,Binders,Heavy Duty Binder,1204.97,1,131.79
+943,CA-100942,2020-11-19,2020-11-21,First Class,Customer 74,Home Office,Ohio,United States,Office Supplies,Paper,Premium Paper,677.83,3,124.64
+944,CA-100943,2020-11-20,2020-11-21,Same Day,Customer 384,Home Office,Georgia,United States,Furniture,Bookcases,Wooden Shelf,1459.58,5,176.66
+945,CA-100944,2020-11-20,2020-11-24,First Class,Customer 269,Corporate,Florida,United States,Furniture,Chairs,Leather Chair,1108.75,7,66.01
+946,CA-100945,2020-11-21,2020-11-22,First Class,Customer 444,Consumer,Florida,United States,Technology,Phones,Basic Phone,788.61,6,89.43
+947,CA-100946,2020-11-22,2020-11-24,First Class,Customer 294,Home Office,California,United States,Furniture,Chairs,Recliner,538.3,5,326.01
+948,CA-100947,2020-11-23,2020-11-27,First Class,Customer 31,Home Office,Texas,United States,Office Supplies,Art,Sketch Pad,306.09,7,226.03
+949,CA-100948,2020-11-23,2020-11-28,First Class,Customer 67,Corporate,New York,United States,Furniture,Tables,Meeting Table,1322.82,7,275.8
+950,CA-100949,2020-11-24,2020-11-26,Second Class,Customer 92,Home Office,Ohio,United States,Technology,Phones,Basic Phone,1182.58,4,97.1
+951,CA-100950,2020-11-25,2020-11-26,Second Class,Customer 62,Corporate,New York,United States,Furniture,Chairs,Leather Chair,1319.8,1,-18.29
+952,CA-100951,2020-11-25,2020-12-01,Standard Class,Customer 235,Consumer,Washington,United States,Office Supplies,Storage,Filing Box,694.0,6,187.22
+953,CA-100952,2020-11-26,2020-12-01,Same Day,Customer 351,Corporate,Georgia,United States,Furniture,Bookcases,Steel Bookcase,1105.7,3,245.29
+954,CA-100953,2020-11-27,2020-12-02,Second Class,Customer 288,Home Office,California,United States,Furniture,Bookcases,Steel Bookcase,1131.95,6,177.55
+955,CA-100954,2020-11-28,2020-12-04,Same Day,Customer 73,Consumer,Florida,United States,Technology,Phones,Basic Phone,1231.6,3,183.25
+956,CA-100955,2020-11-28,2020-12-01,Second Class,Customer 184,Home Office,Illinois,United States,Office Supplies,Binders,Heavy Duty Binder,1297.49,7,147.33
+957,CA-100956,2020-11-29,2020-12-02,Standard Class,Customer 211,Corporate,Washington,United States,Office Supplies,Art,Sketch Pad,366.44,3,120.26
+958,CA-100957,2020-11-30,2020-12-05,Second Class,Customer 123,Consumer,Florida,United States,Office Supplies,Art,Sketch Pad,319.74,1,391.65
+959,CA-100958,2020-12-01,2020-12-02,Standard Class,Customer 282,Home Office,New York,United States,Office Supplies,Paper,Copy Paper 500pk,709.69,2,120.97
+960,CA-100959,2020-12-01,2020-12-05,Second Class,Customer 165,Home Office,Ohio,United States,Furniture,Tables,Meeting Table,1137.53,7,348.98
+961,CA-100960,2020-12-02,2020-12-08,Second Class,Customer 169,Home Office,Illinois,United States,Office Supplies,Binders,3-Ring Binder,556.68,7,183.28
+962,CA-100961,2020-12-03,2020-12-05,Second Class,Customer 23,Consumer,Georgia,United States,Furniture,Bookcases,Steel Bookcase,612.92,4,307.6
+963,CA-100962,2020-12-03,2020-12-07,First Class,Customer 475,Home Office,California,United States,Office Supplies,Binders,3-Ring Binder,919.43,5,271.62
+964,CA-100963,2020-12-04,2020-12-09,Second Class,Customer 234,Consumer,Illinois,United States,Technology,Accessories,Bluetooth Headset,201.69,6,64.83
+965,CA-100964,2020-12-05,2020-12-06,First Class,Customer 31,Consumer,New York,United States,Office Supplies,Storage,Filing Box,114.35,7,-29.27
+966,CA-100965,2020-12-06,2020-12-10,Standard Class,Customer 280,Home Office,Washington,United States,Office Supplies,Storage,Filing Box,994.54,2,318.74
+967,CA-100966,2020-12-06,2020-12-11,Second Class,Customer 257,Home Office,Texas,United States,Office Supplies,Binders,3-Ring Binder,722.76,1,315.59
+968,CA-100967,2020-12-07,2020-12-09,Same Day,Customer 21,Consumer,California,United States,Office Supplies,Binders,3-Ring Binder,484.39,1,-27.27
+969,CA-100968,2020-12-08,2020-12-14,Second Class,Customer 175,Home Office,Texas,United States,Technology,Machines,Fax Machine,1226.42,6,-49.82
+970,CA-100969,2020-12-09,2020-12-11,Same Day,Customer 202,Corporate,California,United States,Office Supplies,Art,Marker Set,1343.99,4,5.48
+971,CA-100970,2020-12-09,2020-12-15,Second Class,Customer 410,Consumer,New York,United States,Office Supplies,Paper,Premium Paper,1146.59,1,222.71
+972,CA-100971,2020-12-10,2020-12-11,First Class,Customer 56,Consumer,Florida,United States,Furniture,Chairs,Recliner,1238.13,9,195.2
+973,CA-100972,2020-12-11,2020-12-13,First Class,Customer 49,Home Office,Florida,United States,Furniture,Tables,Wood Table,101.06,1,22.32
+974,CA-100973,2020-12-12,2020-12-18,Same Day,Customer 61,Consumer,California,United States,Technology,Phones,Basic Phone,960.88,8,233.69
+975,CA-100974,2020-12-12,2020-12-17,Standard Class,Customer 170,Home Office,California,United States,Office Supplies,Storage,Plastic Crate,449.87,4,131.08
+976,CA-100975,2020-12-13,2020-12-15,Second Class,Customer 88,Consumer,Illinois,United States,Technology,Machines,Fax Machine,104.28,6,223.07
+977,CA-100976,2020-12-14,2020-12-16,Second Class,Customer 186,Home Office,New York,United States,Furniture,Tables,Wood Table,606.99,3,37.21
+978,CA-100977,2020-12-14,2020-12-20,Second Class,Customer 458,Home Office,Florida,United States,Office Supplies,Storage,Filing Box,832.75,3,183.32
+979,CA-100978,2020-12-15,2020-12-21,First Class,Customer 383,Consumer,Washington,United States,Technology,Machines,Printer A4,802.76,4,128.32
+980,CA-100979,2020-12-16,2020-12-19,First Class,Customer 37,Corporate,California,United States,Technology,Accessories,Bluetooth Headset,685.15,6,253.99
+981,CA-100980,2020-12-17,2020-12-22,Standard Class,Customer 150,Home Office,Texas,United States,Technology,Phones,Basic Phone,118.61,3,393.22
+982,CA-100981,2020-12-17,2020-12-23,Second Class,Customer 445,Consumer,Washington,United States,Technology,Phones,Basic Phone,813.21,5,37.55
+983,CA-100982,2020-12-18,2020-12-21,Standard Class,Customer 170,Consumer,California,United States,Technology,Phones,Basic Phone,1351.86,2,183.62
+984,CA-100983,2020-12-19,2020-12-20,First Class,Customer 493,Corporate,Georgia,United States,Furniture,Bookcases,Wooden Shelf,793.33,4,62.94
+985,CA-100984,2020-12-20,2020-12-21,Standard Class,Customer 80,Home Office,California,United States,Office Supplies,Binders,3-Ring Binder,843.92,2,228.52
+986,CA-100985,2020-12-20,2020-12-23,Second Class,Customer 123,Corporate,Illinois,United States,Office Supplies,Art,Marker Set,976.55,5,-22.28
+987,CA-100986,2020-12-21,2020-12-27,Second Class,Customer 235,Home Office,Florida,United States,Technology,Phones,Smartphone X,103.07,7,161.07
+988,CA-100987,2020-12-22,2020-12-26,First Class,Customer 45,Consumer,Washington,United States,Technology,Accessories,USB Cable,267.69,1,-9.72
+989,CA-100988,2020-12-22,2020-12-23,Same Day,Customer 160,Corporate,Georgia,United States,Technology,Phones,Basic Phone,817.39,4,84.49
+990,CA-100989,2020-12-23,2020-12-28,Same Day,Customer 79,Consumer,Florida,United States,Technology,Phones,Basic Phone,588.61,5,16.82
+991,CA-100990,2020-12-24,2020-12-27,Same Day,Customer 186,Home Office,New York,United States,Technology,Accessories,Bluetooth Headset,1332.37,7,78.8
+992,CA-100991,2020-12-25,2020-12-30,Second Class,Customer 378,Corporate,Florida,United States,Furniture,Bookcases,Steel Bookcase,320.01,9,75.82
+993,CA-100992,2020-12-25,2020-12-30,Second Class,Customer 151,Consumer,Washington,United States,Furniture,Tables,Meeting Table,968.91,6,297.44
+994,CA-100993,2020-12-26,2020-12-29,Second Class,Customer 29,Home Office,Ohio,United States,Technology,Machines,Printer A4,1339.45,3,254.64
+995,CA-100994,2020-12-27,2021-01-02,Standard Class,Customer 369,Consumer,New York,United States,Technology,Phones,Basic Phone,341.68,3,398.33
+996,CA-100995,2020-12-28,2020-12-31,Standard Class,Customer 423,Consumer,California,United States,Office Supplies,Art,Sketch Pad,838.36,6,326.48
+997,CA-100996,2020-12-28,2020-12-29,Second Class,Customer 52,Corporate,Georgia,United States,Furniture,Chairs,Leather Chair,466.16,9,212.16
+998,CA-100997,2020-12-29,2020-12-30,Same Day,Customer 467,Home Office,Washington,United States,Office Supplies,Paper,Copy Paper 500pk,16.97,2,-25.6
+999,CA-100998,2020-12-30,2021-01-04,Same Day,Customer 327,Home Office,Illinois,United States,Furniture,Chairs,Leather Chair,634.24,5,381.02
+1000,CA-100999,2020-12-31,2021-01-05,First Class,Customer 97,Consumer,California,United States,Furniture,Chairs,Recliner,856.38,2,45.73
